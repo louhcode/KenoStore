@@ -3,21 +3,21 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-    <title>Keno Store - Jasa Akun Premium Terpercaya & Bergaransi</title>
+    <title>Keno Store 2.2 - Jasa Akun Premium Terpercaya & Bergaransi</title>
     
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Dapatkan akun premium Netflix, Spotify, Canva Pro, YouTube Premium, dan aplikasi lainnya dengan harga murah, proses cepat, dan garansi penuh hanya di KenoStore.">
+    <!-- Meta Tag SEO Lengkap -->
+    <meta name="description" content="Dapatkan akun premium Netflix, Spotify, Canva Pro, YouTube Premium, dan aplikasi lainnya dengan harga murah, proses cepat, dan garansi penuh hanya di KenoStore 2.2.">
     <meta name="keywords" content="netflix premium, spotify premium, youtube premium, canva pro murah, akun premium murah, KenoStore">
     <meta name="author" content="KenoStore">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://KenoStore.github.io/">
-    <meta property="og:title" content="KenoStore - Jasa Akun Premium Terpercaya">
-    <meta property="og:description" content="Penyedia aplikasi premium digital terlengkap dengan pelayanan cepat, aman, dan bergaransi penuh.">
+    <meta property="og:title" content="KenoStore 2.2 - Jasa Akun Premium Terpercaya">
+    <meta property="og:description" content="Penyedia aplikasi premium digital terlengkap dengan pelayanan cepat, aman, dan garansi penuh.">
     <meta property="og:image" content="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&h=630&q=80">
 
-    <!-- Tailwind CSS CDN -->
+    <!-- CDN Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -41,6 +41,7 @@
                             blue: '#2563eb',
                             pink: '#db2777',
                             purple: '#7c3aed',
+                            glow: '#3b82f6'
                         }
                     }
                 }
@@ -48,14 +49,14 @@
         }
     </script>
 
-    <!-- Font Awesome Icons & Fonts -->
+    <!-- Font Awesome untuk Ikon Premium -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
     <style>
-        /* Anti-Leak & No-Horizontal-Scroll Core Rules */
+        /* Pengaturan Dasar Anti Kebocoran Lebar Layar */
         html, body {
             background-color: #020205;
             margin: 0;
@@ -68,7 +69,7 @@
             font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
         }
 
-        /* Apple Frosted Liquid Glass Panel with high-end premium fidelity */
+        /* Desain Frosted Glass Berkualitas Tinggi */
         .liquid-glass {
             background: rgba(255, 255, 255, 0.02);
             backdrop-filter: blur(24px) saturate(180%);
@@ -86,15 +87,15 @@
         @media (min-width: 768px) {
             .liquid-glass-hover:hover {
                 background: rgba(255, 255, 255, 0.05);
-                border-color: rgba(255, 255, 255, 0.12);
+                border-color: rgba(37, 99, 211, 0.4);
                 box-shadow: 
-                    0 20px 40px rgba(0, 0, 0, 0.7),
+                    0 20px 40px rgba(37, 99, 211, 0.15),
                     inset 0 1px 1px rgba(255, 255, 255, 0.1);
                 transform: translateY(-4px);
             }
         }
 
-        /* Fluid Gradient Blobs */
+        /* Animasi Latar Belakang Gradasi Cairan */
         @keyframes morphBlob {
             0%, 100% {
                 border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
@@ -113,40 +114,40 @@
         .fluid-blob {
             position: absolute;
             mix-blend-mode: screen;
-            filter: blur(100px);
+            filter: blur(120px);
             animation: morphBlob 16s infinite alternate ease-in-out;
             pointer-events: none;
             z-index: 0;
-            opacity: 0.6;
+            opacity: 0.5;
         }
 
         .blob-1 {
-            width: 250px;
-            height: 250px;
-            background: radial-gradient(circle, rgba(124, 58, 237, 0.35) 0%, rgba(0,0,0,0) 70%);
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(124, 58, 237, 0.4) 0%, rgba(0,0,0,0) 70%);
             top: -50px;
             left: -50px;
         }
 
         .blob-2 {
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(37, 99, 211, 0.3) 0%, rgba(0,0,0,0) 70%);
+            width: 350px;
+            height: 350px;
+            background: radial-gradient(circle, rgba(37, 99, 211, 0.35) 0%, rgba(0,0,0,0) 70%);
             top: 40%;
             right: -100px;
             animation-delay: -4s;
         }
 
         .blob-3 {
-            width: 280px;
-            height: 280px;
-            background: radial-gradient(circle, rgba(219, 39, 119, 0.25) 0%, rgba(0,0,0,0) 70%);
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle, rgba(219, 39, 119, 0.3) 0%, rgba(0,0,0,0) 70%);
             bottom: 5%;
             left: -80px;
             animation-delay: -8s;
         }
 
-        /* Subtle floating graphic motion */
+        /* Animasi Melayang Halus */
         @keyframes subtleFloat {
             0%, 100% { transform: translateY(0); }
             50% { transform: translateY(-8px); }
@@ -155,7 +156,7 @@
             animation: subtleFloat 5s ease-in-out infinite;
         }
 
-        /* Scrollbars optimization */
+        /* Menyembunyikan Scrollbar Namun Tetap Dapat Digeser */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
@@ -164,7 +165,7 @@
             scrollbar-width: none;
         }
 
-        /* Smooth reveal element state */
+        /* Efek Muncul Saat Digulir */
         .scroll-reveal {
             opacity: 0;
             transform: translateY(20px);
@@ -175,7 +176,7 @@
             transform: translateY(0);
         }
 
-        /* Interactive horizontal scrolling shadows for mobile filters */
+        /* Wadah Masker Gradasi untuk Menyaring Kategori di Seluler */
         .gradient-mask-container {
             position: relative;
         }
@@ -189,78 +190,109 @@
             background: linear-gradient(90deg, rgba(2,2,5,0) 0%, rgba(2,2,5,1) 100%);
             pointer-events: none;
         }
+
+        /* Animasi Berkedip Halus untuk Status Ready */
+        @keyframes pulseGlow {
+            0%, 100% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.2); }
+            50% { box-shadow: 0 0 15px rgba(16, 185, 129, 0.6); }
+        }
+        .pulse-ready {
+            animation: pulseGlow 2s infinite;
+        }
     </style>
 </head>
 <body class="text-slate-100 antialiased">
 
-    <!-- MASTER WRAPPER: Menjaga segala hal di dalam batas lebar layar 100% tanpa celah samping -->
+    <!-- BUNGKUSAN UTAMA -->
     <div class="relative w-full overflow-x-hidden flex flex-col min-h-screen">
 
-        <!-- Fluid Background Blobs confined within the overflow-hidden wrapper -->
+        <!-- Latar Belakang Gradasi Dinamis -->
         <div class="fluid-blob blob-1"></div>
         <div class="fluid-blob blob-2"></div>
         <div class="fluid-blob blob-3"></div>
 
-        <!-- Loading Screen (Mobile-First responsive centered spinner) -->
+        <!-- BILAH PENGUMUMAN & PROMO KILAT -->
+        <!-- <div class="bg-gradient-to-r from-blue-700 via-purple-700 to-pink-600 text-white text-center py-2 px-4 z-50 relative flex flex-col sm:flex-row justify-center items-center gap-2 text-[11px] sm:text-xs font-bold shadow-md">
+            <span class="flex items-center gap-1.5">
+                <i class="fa-solid fa-bolt animate-bounce text-yellow-300"></i>
+                <span>PROMO KILAT AKUN PREMIUM: POTONGAN SAMPAI 50% HARI INI!</span>
+            </span>
+            <div class="flex items-center gap-1 bg-black/30 px-2 py-0.5 rounded-full text-white tracking-wider" id="flash-sale-timer">
+                <span>00</span>:<span>00</span>:<span>00</span>:<span>00</span> Sisa Waktu
+            </div>
+        </div> -->
+
+        <!-- LAYAR LOADING AWAL -->
         <div id="loading-screen" class="fixed inset-0 z-50 flex flex-col items-center justify-center bg-apple-black transition-opacity duration-500">
             <div class="relative flex flex-col items-center">
-                <span class="flex h-12 w-12 relative mb-4">
+                <span class="flex h-16 w-16 relative mb-4">
                     <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-apple-blue opacity-75"></span>
-                    <span class="relative inline-flex rounded-full h-12 w-12 bg-apple-blue/80 flex items-center justify-center">
-                        <i class="fa-solid fa-crown text-white text-sm"></i>
+                    <span class="relative inline-flex rounded-full h-16 w-16 bg-gradient-to-tr from-apple-blue to-apple-purple flex items-center justify-center shadow-lg shadow-blue-500/35">
+                        <i class="fa-solid fa-crown text-white text-xl animate-pulse"></i>
                     </span>
                 </span>
-                <h2 class="text-lg font-bold tracking-tight text-white">KenoStore</h2>
-                <p class="text-[11px] text-apple-textMuted mt-1">Sleek. Fast. Responsive.</p>
+                <h2 class="text-xl font-extrabold tracking-tight text-white">Keno Store</h2>
+                <p class="text-[11px] text-apple-textMuted mt-1">Mengunduh Sistem Premium...</p>
             </div>
         </div>
 
-        <nav class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-apple-black/70 backdrop-blur-lg border-b border-white/5" id="navbar">
+        <!-- NAVIGASI UTAMA -->
+        <nav class="fixed top-10 left-0 right-0 z-40 transition-all duration-300 bg-apple-black/70 backdrop-blur-lg border-b border-white/5" id="navbar">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="flex items-center justify-between h-14 sm:h-18">
-                    <!-- Logo -->
+                    <!-- Logo Utama -->
                     <div class="flex-shrink-0">
-                        <a href="#home" class="flex items-center gap-2 text-base sm:text-xl font-extrabold text-white tracking-tight">
-                            <i class="fa-solid fa-crown text-apple-blue"></i>
-                            <span>Keno Store</span>
+                        <a href="#home" class="flex items-center gap-2 text-base sm:text-xl font-extrabold text-white tracking-tight group">
+                            <span class="p-1.5 rounded-lg bg-blue-600 flex items-center justify-center group-hover:scale-110 transition-transform">
+                                <i class="fa-solid fa-crown text-white text-xs sm:text-sm"></i>
+                            </span>
+                            <span>Keno Store <span class="text-blue-500 font-medium text-xs"></span></span>
                         </a>
                     </div>
 
-                    <!-- Desktop Menu -->
+                    <!-- Menu Navigasi Desktop -->
                     <div class="hidden md:flex items-center space-x-6 lg:space-x-8 text-xs sm:text-sm font-medium">
                         <a href="#home" class="text-apple-textMuted hover:text-white transition-colors">Beranda</a>
-                        <a href="#produk" class="text-apple-textMuted hover:text-white transition-colors">Katalog</a>
-                        <a href="#fitur" class="text-apple-textMuted hover:text-white transition-colors">Layanan</a>
+                        <a href="#produk" class="text-apple-textMuted hover:text-white transition-colors">Katalog Akun</a>
+                        <a href="#testimoni" class="text-apple-textMuted hover:text-white transition-colors">Testimoni</a>
                         <a href="#faq" class="text-apple-textMuted hover:text-white transition-colors">FAQ</a>
-                        <a href="#kontak" class="text-apple-textMuted hover:text-white transition-colors">Hubungi Kami</a>
+                        <a href="#kontak" class="text-apple-textMuted hover:text-white transition-colors">Kontak</a>
                     </div>
 
-                    <!-- Action Button (Desktop Only) -->
-                    <div class="hidden md:block">
-                        <a href="#produk" class="px-4 py-2 rounded-full bg-white text-apple-black font-semibold text-xs transition-transform hover:scale-105 active:scale-95 shadow-md">
+                    <!-- Tombol Aksi Kanan -->
+                    <div class="hidden md:flex items-center gap-4">
+                        <button id="cart-nav-btn" class="relative p-2.5 rounded-full bg-white/5 hover:bg-white/10 text-white transition-all active:scale-90 border border-white/10" aria-label="Buka Keranjang">
+                            <i class="fa-solid fa-shopping-cart text-sm"></i>
+                            <span id="cart-badge-nav" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-500 text-white text-[9px] font-bold flex items-center justify-center hidden">0</span>
+                        </button>
+                        <a href="#produk" class="px-4 py-2 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-xs transition-transform hover:scale-105 active:scale-95 shadow-md shadow-blue-500/10">
                             Mulai Belanja
                         </a>
                     </div>
 
-                    <!-- Mobile Menu Button with Touch-Optimized target -->
-                    <div class="flex md:hidden items-center">
-                        <button id="mobile-menu-btn" class="p-2 -mr-2 text-slate-300 hover:text-white focus:outline-none" aria-label="Open Menu">
+                    <!-- Tombol Menu Seluler -->
+                    <div class="flex md:hidden items-center gap-3">
+                        <button id="cart-nav-btn-mobile" class="relative p-2 text-slate-300 hover:text-white" aria-label="Buka Keranjang">
+                            <i class="fa-solid fa-shopping-cart text-base"></i>
+                            <span id="cart-badge-nav-mobile" class="absolute -top-1 -right-1 w-4.5 h-4.5 rounded-full bg-red-500 text-white text-[8px] font-bold flex items-center justify-center hidden">0</span>
+                        </button>
+                        <button id="mobile-menu-btn" class="p-2 text-slate-300 hover:text-white focus:outline-none" aria-label="Buka Menu">
                             <i class="fa-solid fa-bars-staggered text-lg" id="menu-icon"></i>
                         </button>
                     </div>
                 </div>
             </div>
 
-            <!-- Mobile Drawer Menu with blur background -->
+            <!-- Menu Drawer Seluler -->
             <div class="hidden md:hidden bg-apple-black/95 backdrop-blur-2xl border-b border-white/10 transition-all duration-300 max-h-[100vh] overflow-y-auto" id="mobile-menu">
                 <div class="px-4 pt-2 pb-6 space-y-1.5 text-sm font-medium">
                     <a href="#home" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Beranda</a>
-                    <a href="#produk" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Katalog</a>
-                    <a href="#fitur" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Layanan</a>
+                    <a href="#produk" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Katalog Akun</a>
+                    <a href="#testimoni" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Testimoni</a>
                     <a href="#faq" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">FAQ</a>
-                    <a href="#kontak" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Hubungi Kami</a>
+                    <a href="#kontak" class="block px-3 py-3 rounded-xl text-slate-300 hover:bg-white/5 active:bg-white/5 hover:text-white">Kontak Kami</a>
                     <div class="pt-4 px-3">
-                        <a href="#produk" class="block w-full text-center py-3 rounded-full bg-white text-apple-black font-bold text-xs">
+                        <a href="#produk" class="block w-full text-center py-3 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-xs shadow-lg shadow-blue-500/10">
                             Mulai Belanja
                         </a>
                     </div>
@@ -268,143 +300,139 @@
             </div>
         </nav>
 
-        <section id="home" class="relative min-h-screen flex items-center pt-16 sm:pt-24 pb-8 overflow-hidden z-10">
+        <!-- HERO UTAMA -->
+        <section id="home" class="relative min-h-screen flex items-center pt-28 sm:pt-36 pb-8 overflow-hidden z-10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 sm:py-12 w-full">
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-center">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
                     
-                    <!-- Hero Content (Centered on Mobile, left-aligned on desktop) -->
                     <div class="lg:col-span-7 space-y-4 sm:space-y-6 text-center lg:text-left scroll-reveal mt-2">
-                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-apple-blue text-[10px] sm:text-xs font-bold tracking-tight">
-                            <span class="w-1.5 h-1.5 rounded-full bg-apple-blue animate-pulse"></span> Jasa Layanan Premium No. 1
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-500/10 border border-blue-500/20 text-blue-400 text-[10px] sm:text-xs font-bold tracking-tight">
+                            <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span> Keno Store Jasa Akun Premium No. 1
                         </div>
                         
-                        <h1 class="text-2xl sm:text-4xl lg:text-6xl font-black tracking-tight leading-[1.2] text-white px-2 lg:px-0">
-                            Hiburan Tanpa Batas dengan <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-apple-purple to-pink-400">Akun Premium Resmi</span>
+                        <h1 class="text-3xl sm:text-5xl lg:text-7xl font-black tracking-tight leading-[1.1] text-white px-2 lg:px-0">
+                            Nikmati Hiburan <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-apple-purple to-pink-400">Tanpa Batas</span> & Bebas Iklan
                         </h1>
                         
                         <p class="text-xs sm:text-base text-apple-textMuted max-w-lg mx-auto lg:mx-0 font-medium leading-relaxed px-4 lg:px-0">
-                            Nikmati streaming film, musik, dan tools produktivitas premium tanpa iklan. Harga bersahabat, pengiriman instan, dan garansi penuh.
+                            Pusat akun premium Netflix, Spotify, Canva Pro, YouTube, dan lisensi digital terpercaya. Lebih hemat dari harga retail, proses instan 5 menit langsung aktif, dan jaminan garansi penuh.
                         </p>
                         
-                        <!-- Tactile Tap-friendly Action Buttons -->
-                        <div class="flex flex-col sm:flex-row gap-2.5 justify-center lg:justify-start pt-2 px-4 lg:px-0">
-                            <a href="#produk" class="px-5 py-3 rounded-full bg-apple-blue hover:bg-blue-600 text-white font-bold text-xs sm:text-sm text-center transition-transform active:scale-[0.97] shadow-lg shadow-blue-600/20">
-                                Lihat Katalog Produk
+                        <div class="flex flex-col sm:flex-row gap-3 justify-center lg:justify-start pt-2 px-4 lg:px-0">
+                            <a href="#produk" class="px-6 py-3.5 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-xs sm:text-sm text-center transition-transform active:scale-[0.97] shadow-lg shadow-blue-500/25 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-cart-shopping"></i> Temukan Aplikasi Premium
                             </a>
-                            <a href="https://wa.me/6285117108969?text=Halo%20Admin%20KenoStore,%20saya%20ingin%20tanya%20mengenai%20akun%20premium." target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-full bg-white/5 active:bg-white/10 text-slate-200 font-bold text-xs sm:text-sm text-center border border-white/10 transition-transform active:scale-[0.97] flex items-center justify-center gap-2">
-                                <i class="fa-brands fa-whatsapp text-emerald-500 text-base"></i> Konsultasi Admin
+                            <a href="https://wa.me/6285117108969?text=Halo%20Admin%20KenoStore,%20saya%20ingin%20tanya%20mengenai%20akun%20premium%20terbaru." target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-full bg-white/5 active:bg-white/10 text-slate-200 font-bold text-xs sm:text-sm text-center border border-white/10 transition-transform active:scale-[0.97] flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-emerald-500 text-base"></i> Hubungi Admin
                             </a>
                         </div>
                     </div>
 
+                    <!-- Slide Promo -->
                     <div class="lg:col-span-5 relative mt-4 lg:mt-0 flex flex-col items-center justify-center scroll-reveal w-full">
                         <div class="relative w-full max-w-[290px] sm:max-w-[340px] aspect-[4/5] float-graphic group">
                             
-                            <!-- Main Card -->
-                            <div class="w-full h-full rounded-[1.75rem] overflow-hidden liquid-glass shadow-2xl relative">
-                                <!-- Slider Container -->
+                            <div class="w-full h-full rounded-[2rem] overflow-hidden liquid-glass shadow-2xl relative">
                                 <div id="hero-carousel-track" class="flex h-full w-full transition-transform duration-500 ease-out">
                                     
-                                    <!-- Slide 1: Popular Apps -->
-                                    <div class="w-full h-full flex-shrink-0 p-5 flex flex-col justify-between select-none">
+                                    <!-- Slide 1 -->
+                                    <div class="w-full h-full flex-shrink-0 p-6 flex flex-col justify-between select-none">
                                         <div class="flex items-center justify-between z-10">
-                                            <span class="text-[9px] font-bold text-apple-textMuted uppercase tracking-widest">Aplikasi Terpopuler</span>
-                                            <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[9px] font-bold flex items-center gap-1 border border-emerald-500/20">
-                                                <span class="h-1 w-1 rounded-full bg-emerald-400 animate-pulse"></span> Stok Ready
+                                            <span class="text-[9px] font-bold text-blue-400 uppercase tracking-widest bg-blue-500/10 px-2.5 py-1 rounded-full border border-blue-500/20">Aplikasi Terpopuler</span>
+                                            <span class="px-2 py-0.5 rounded-full bg-emerald-500/10 text-emerald-400 text-[9px] font-bold flex items-center gap-1 border border-emerald-500/20 pulse-ready">
+                                                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Stok Siap
                                             </span>
                                         </div>
 
                                         <div class="my-auto py-2 flex flex-col items-center justify-center z-10 text-center">
-                                            <div class="flex gap-3 mb-3.5 items-center justify-center">
-                                                <div class="w-9 h-9 rounded-xl bg-red-600/10 flex items-center justify-center border border-red-500/20 text-red-500 text-base font-bold shadow-md shadow-red-500/5">N</div>
-                                                <div class="w-11 h-11 rounded-2xl bg-emerald-600/10 flex items-center justify-center border border-emerald-500/20 text-emerald-400 text-lg font-bold shadow-lg shadow-emerald-500/15 scale-110"><i class="fa-brands fa-spotify"></i></div>
-                                                <div class="w-9 h-9 rounded-xl bg-blue-600/10 flex items-center justify-center border border-blue-500/20 text-blue-400 text-base font-bold shadow-md shadow-blue-500/5">C</div>
+                                            <div class="flex gap-3 mb-4 items-center justify-center">
+                                                <div class="w-10 h-10 rounded-xl bg-red-600/20 flex items-center justify-center border border-red-500/30 text-red-500 text-lg font-bold shadow-md shadow-red-500/5">N</div>
+                                                <div class="w-12 h-12 rounded-2xl bg-emerald-600/20 flex items-center justify-center border border-emerald-500/30 text-emerald-400 text-xl font-bold shadow-lg shadow-emerald-500/15 scale-110"><i class="fa-brands fa-spotify"></i></div>
+                                                <div class="w-10 h-10 rounded-xl bg-blue-600/20 flex items-center justify-center border border-blue-500/30 text-blue-400 text-lg font-bold shadow-md shadow-blue-500/5">C</div>
                                             </div>
-                                            <h3 class="text-sm sm:text-base font-extrabold text-white mb-1">Mulai Rp 10.000 saja</h3>
-                                            <p class="text-[10px] sm:text-xs text-apple-textMuted max-w-[210px] leading-relaxed">Nikmati beragam hiburan terbaik dan tools produktivitas premium dalam genggaman.</p>
+                                            <h3 class="text-base sm:text-lg font-extrabold text-white mb-1">Mulai Rp 10.000 Saja</h3>
+                                            <p class="text-[11px] sm:text-xs text-apple-textMuted max-w-[220px] leading-relaxed">Nikmati beragam hiburan terbaik tanpa batasan serta aneka alat bantu produktivitas berkualitas premium.</p>
                                         </div>
 
                                         <div class="space-y-2 z-10">
                                             <div class="h-px bg-white/5"></div>
                                             <div class="flex justify-between items-center text-[10px] text-apple-textMuted">
-                                                <span>Garansi Pembelian</span>
-                                                <span class="text-white font-bold">100% Full Garansi</span>
+                                                <span>Jaminan Akun</span>
+                                                <span class="text-white font-bold">100% Bergaransi Penuh</span>
                                             </div>
                                         </div>
                                     </div>
 
-                                    <!-- Slide 2: Streaming Premium -->
-                                    <div class="w-full h-full flex-shrink-0 p-5 flex flex-col justify-between select-none">
+                                    <!-- Slide 2 -->
+                                    <div class="w-full h-full flex-shrink-0 p-6 flex flex-col justify-between select-none">
                                         <div class="flex items-center justify-between z-10">
-                                            <span class="text-[9px] font-bold text-apple-textMuted uppercase tracking-widest">Streaming Cinema</span>
+                                            <span class="text-[9px] font-bold text-rose-400 uppercase tracking-widest bg-rose-500/10 px-2.5 py-1 rounded-full border border-rose-500/20">Bioskop Premium</span>
                                             <span class="px-2 py-0.5 rounded-full bg-rose-500/10 text-rose-400 text-[9px] font-bold flex items-center gap-1 border border-rose-500/20">
-                                                <span class="h-1 w-1 rounded-full bg-rose-400 animate-pulse"></span> Ultra HD 4K
+                                                <span class="h-1.5 w-1.5 rounded-full bg-rose-400 animate-pulse"></span> Ultra HD 4K
                                             </span>
                                         </div>
 
                                         <div class="my-auto py-2 flex flex-col items-center justify-center z-10 text-center">
-                                            <div class="flex gap-3 mb-3.5 items-center justify-center">
-                                                <div class="w-9 h-9 rounded-xl bg-red-600/10 flex items-center justify-center border border-red-500/20 text-red-500 text-base font-bold shadow-md shadow-red-500/5">N</div>
-                                                <div class="w-11 h-11 rounded-2xl bg-rose-600/10 flex items-center justify-center border border-rose-500/20 text-rose-500 text-lg font-bold shadow-lg shadow-rose-500/15 scale-110"><i class="fa-brands fa-youtube"></i></div>
-                                                <div class="w-9 h-9 rounded-xl bg-blue-900/10 flex items-center justify-center border border-blue-800/20 text-blue-400 text-base font-bold">D+</div>
+                                            <div class="flex gap-3 mb-4 items-center justify-center">
+                                                <div class="w-10 h-10 rounded-xl bg-red-600/25 flex items-center justify-center border border-red-500/30 text-red-500 text-lg font-bold shadow-md">N</div>
+                                                <div class="w-12 h-12 rounded-2xl bg-rose-600/25 flex items-center justify-center border border-rose-500/30 text-rose-500 text-xl font-bold shadow-lg scale-110"><i class="fa-brands fa-youtube"></i></div>
+                                                <div class="w-10 h-10 rounded-xl bg-blue-900/25 flex items-center justify-center border border-blue-800/30 text-blue-400 text-sm font-bold">D+</div>
                                             </div>
-                                            <h3 class="text-sm sm:text-base font-extrabold text-white mb-1">Streaming Bebas Iklan</h3>
-                                            <p class="text-[10px] sm:text-xs text-apple-textMuted max-w-[210px] leading-relaxed">Nonton serial favorit serta film box office sepuasnya tanpa gangguan jeda iklan.</p>
+                                            <h3 class="text-base sm:text-lg font-extrabold text-white mb-1">Streaming Lancar Tanpa Iklan</h3>
+                                            <p class="text-[11px] sm:text-xs text-apple-textMuted max-w-[220px] leading-relaxed">Nonton serial original favorit, film bioskop box office terbaru dengan resolusi 4K sepuasnya.</p>
                                         </div>
 
                                         <div class="space-y-2 z-10">
                                             <div class="h-px bg-white/5"></div>
                                             <div class="flex justify-between items-center text-[10px] text-apple-textMuted">
-                                                <span>Kecepatan Akun</span>
-                                                <span class="text-white font-bold">Proses Super Cepat</span>
+                                                <span>Sistem Akun</span>
+                                                <span class="text-white font-bold">Langsung Aktif Instan</span>
                                             </div>
                                         </div>
                                     </div>
 
-                                    <!-- Slide 3: AI productivity tools -->
-                                    <div class="w-full h-full flex-shrink-0 p-5 flex flex-col justify-between select-none">
+                                    <!-- Slide 3 -->
+                                    <div class="w-full h-full flex-shrink-0 p-6 flex flex-col justify-between select-none">
                                         <div class="flex items-center justify-between z-10">
-                                            <span class="text-[9px] font-bold text-apple-textMuted uppercase tracking-widest">Produktivitas & AI</span>
+                                            <span class="text-[9px] font-bold text-teal-400 uppercase tracking-widest bg-teal-500/10 px-2.5 py-1 rounded-full border border-teal-500/20">Kecerdasan Buatan</span>
                                             <span class="px-2 py-0.5 rounded-full bg-cyan-500/10 text-cyan-400 text-[9px] font-bold flex items-center gap-1 border border-cyan-500/20">
-                                                <span class="h-1 w-1 rounded-full bg-cyan-400 animate-pulse"></span> Fitur Pro
+                                                <span class="h-1.5 w-1.5 rounded-full bg-cyan-400 animate-pulse"></span> Fitur Pro AI
                                             </span>
                                         </div>
 
                                         <div class="my-auto py-2 flex flex-col items-center justify-center z-10 text-center">
-                                            <div class="flex gap-3 mb-3.5 items-center justify-center">
-                                                <div class="w-9 h-9 rounded-xl bg-teal-600/10 flex items-center justify-center border border-teal-500/20 text-teal-400 text-base"><i class="fa-solid fa-robot"></i></div>
-                                                <div class="w-11 h-11 rounded-2xl bg-orange-800/10 flex items-center justify-center border border-orange-700/20 text-orange-400 text-lg font-bold shadow-lg shadow-orange-500/15 scale-110"><i class="fa-solid fa-brain"></i></div>
-                                                <div class="w-9 h-9 rounded-xl bg-indigo-700/10 flex items-center justify-center border border-indigo-600/20 text-indigo-400 text-base"><i class="fa-brands fa-microsoft"></i></div>
+                                            <div class="flex gap-3 mb-4 items-center justify-center">
+                                                <div class="w-10 h-10 rounded-xl bg-teal-600/25 flex items-center justify-center border border-teal-500/30 text-teal-400 text-lg"><i class="fa-solid fa-robot"></i></div>
+                                                <div class="w-12 h-12 rounded-2xl bg-orange-800/25 flex items-center justify-center border border-orange-700/30 text-orange-400 text-xl font-bold shadow-lg scale-110"><i class="fa-solid fa-brain"></i></div>
+                                                <div class="w-10 h-10 rounded-xl bg-indigo-700/25 flex items-center justify-center border border-indigo-600/30 text-indigo-400 text-lg"><i class="fa-brands fa-microsoft"></i></div>
                                             </div>
-                                            <h3 class="text-sm sm:text-base font-extrabold text-white mb-1">Bekerja Lebih Cepat</h3>
-                                            <p class="text-[10px] sm:text-xs text-apple-textMuted max-w-[210px] leading-relaxed">Buka semua batas kecerdasan buatan untuk membantu tugas dan projek harian.</p>
+                                            <h3 class="text-base sm:text-lg font-extrabold text-white mb-1">Mendorong Produktivitas</h3>
+                                            <p class="text-[11px] sm:text-xs text-apple-textMuted max-w-[220px] leading-relaxed">Buka potensi penuh ChatGPT Plus, Canva Pro, dan aneka lisensi AI untuk membantu tugas harian Anda.</p>
                                         </div>
 
                                         <div class="space-y-2 z-10">
                                             <div class="h-px bg-white/5"></div>
                                             <div class="flex justify-between items-center text-[10px] text-apple-textMuted">
-                                                <span>Legalitas Lisensi</span>
-                                                <span class="text-white font-bold">100% Aman & Legal</span>
+                                                <span>Status Lisensi</span>
+                                                <span class="text-white font-bold">100% Aman & Terjamin</span>
                                             </div>
                                         </div>
                                     </div>
 
                                 </div>
 
-                                <!-- Carousel Navigation Arrows -->
-                                <button id="carousel-prev" class="absolute left-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-black/50 backdrop-blur-md border border-white/10 flex items-center justify-center text-white z-20 active:scale-90" aria-label="Previous Slide">
-                                    <i class="fa-solid fa-chevron-left text-[10px]"></i>
+                                <button id="carousel-prev" class="absolute left-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white z-20 active:scale-90" aria-label="Slide Sebelumnya">
+                                    <i class="fa-solid fa-chevron-left text-xs"></i>
                                 </button>
-                                <button id="carousel-next" class="absolute right-2.5 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-black/50 backdrop-blur-md border border-white/10 flex items-center justify-center text-white z-20 active:scale-90" aria-label="Next Slide">
-                                    <i class="fa-solid fa-chevron-right text-[10px]"></i>
+                                <button id="carousel-next" class="absolute right-3 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-black/60 backdrop-blur-md border border-white/15 flex items-center justify-center text-white z-20 active:scale-90" aria-label="Slide Berikutnya">
+                                    <i class="fa-solid fa-chevron-right text-xs"></i>
                                 </button>
                             </div>
 
-                            <!-- Dots indicator -->
-                            <div class="flex justify-center gap-1.5 mt-3 z-20">
-                                <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/20 transition-all duration-300 outline-none" data-index="0" aria-label="Slide 1"></button>
-                                <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/20 transition-all duration-300 outline-none" data-index="1" aria-label="Slide 2"></button>
-                                <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/20 transition-all duration-300 outline-none" data-index="2" aria-label="Slide 3"></button>
+                            <div class="flex justify-center gap-1.5 mt-4 z-20">
+                                <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/25 transition-all duration-300 outline-none" data-index="0" aria-label="Slide 1"></button>
+                                <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/25 transition-all duration-300 outline-none" data-index="1" aria-label="Slide 2"></button>
+                                <button class="carousel-dot w-1.5 h-1.5 rounded-full bg-white/25 transition-all duration-300 outline-none" data-index="2" aria-label="Slide 3"></button>
                             </div>
                         </div>
                     </div>
@@ -413,154 +441,187 @@
             </div>
         </section>
 
-        <section id="produk" class="py-12 sm:py-20 relative z-10">
+        <!-- KATALOG PRODUK -->
+        <section id="produk" class="py-12 sm:py-24 relative z-10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
-                <!-- Section Header -->
-                <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12 space-y-2 scroll-reveal">
-                    <div class="text-apple-blue text-[10px] sm:text-xs font-bold uppercase tracking-widest">Katalog Aplikasi</div>
-                    <h2 class="text-xl sm:text-3xl font-extrabold text-white">Pilih Akun Premium Anda</h2>
-                    <p class="text-xs sm:text-sm text-apple-textMuted px-4">Dapatkan akses premium dengan harga terbaik dan pelayanan bergaransi resmi.</p>
+                <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-2 scroll-reveal">
+                    <div class="text-blue-500 text-[10px] sm:text-xs font-bold uppercase tracking-widest">Katalog Aplikasi Premium</div>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Pilih Layanan Favorit Anda</h2>
+                    <p class="text-xs sm:text-sm text-apple-textMuted px-4">Dapatkan akses langsung akun siap pakai dengan harga termurah dan kualitas terbaik bergaransi penuh.</p>
                 </div>
 
-                <!-- Search and Filter Panel (Optimized for Mobile Touch) -->
-                <div class="mb-6 sm:mb-8 space-y-4 scroll-reveal">
-                    <div class="flex flex-col lg:flex-row gap-3.5 items-center justify-between">
+                <div class="mb-8 sm:mb-12 space-y-4 scroll-reveal">
+                    <div class="flex flex-col lg:flex-row gap-4 items-center justify-between">
                         
-                        <!-- Horizontally scrollable chips with fade out indicator -->
                         <div class="gradient-mask-container w-full lg:w-auto overflow-hidden">
                             <div class="overflow-x-auto no-scrollbar flex flex-row gap-2 py-1 w-full scroll-smooth" id="filter-container">
-                                <button class="filter-btn active flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white text-apple-black" data-category="all">
-                                    Semua
+                                <button class="filter-btn active flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-blue-600 text-white" data-category="all">
+                                    Semua Aplikasi
                                 </button>
-                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5" data-category="streaming">
+                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white" data-category="streaming">
                                     Streaming Film
                                 </button>
-                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5" data-category="music">
+                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white" data-category="music">
                                     Musik
                                 </button>
-                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5" data-category="design">
-                                    Desain & Video
+                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white" data-category="design">
+                                    Desain & Grafis
                                 </button>
-                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5" data-category="productivity">
+                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white" data-category="productivity">
                                     Produktivitas
                                 </button>
-                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5" data-category="games">
+                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white" data-category="games">
                                     Topup Game
                                 </button>
-                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5" data-category="services">
-                                    Layanan
+                                <button class="filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white" data-category="services">
+                                    Layanan & Metode
                                 </button>
                             </div>
                         </div>
 
-                        <!-- Sleek Search Input -->
                         <div class="relative w-full lg:w-80 px-1">
                             <span class="absolute inset-y-0 left-3 flex items-center pl-3.5 pointer-events-none text-apple-textMuted">
                                 <i class="fa-solid fa-magnifying-glass text-xs"></i>
                             </span>
-                            <input type="text" id="search-input" placeholder="Cari nama aplikasi..." class="w-full pl-10 pr-4 py-2.5 bg-white/5 border border-white/10 rounded-full focus:outline-none focus:border-apple-blue focus:bg-white/10 text-xs text-white transition-all placeholder:text-apple-textMuted">
+                            <input type="text" id="search-input" placeholder="Cari nama aplikasi premium..." class="w-full pl-10 pr-4 py-2.5 bg-white/5 border border-white/10 rounded-full focus:outline-none focus:border-apple-blue focus:bg-white/10 text-xs text-white transition-all placeholder:text-apple-textMuted">
                         </div>
                     </div>
                 </div>
 
-                <!-- Highly Optimized Grid: Prevents viewport breakage on mobile screens -->
-                <div class="grid grid-cols-2 xs:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 xl:grid-cols-8 gap-2.5 sm:gap-4 px-1" id="product-grid">
-                    <!-- Dynamic Products will be rendered here -->
+                <div class="grid grid-cols-2 xs:grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 xl:grid-cols-6 gap-3.5 sm:gap-5 px-1" id="product-grid">
+                    <!-- Produk dinamis -->
                 </div>
 
             </div>
         </section>
 
-        <section id="fitur" class="py-12 sm:py-20 bg-white/[0.01] border-y border-white/5 relative z-10">
+        <!-- TESTIMONI -->
+        <section id="testimoni" class="py-12 sm:py-24 relative z-10">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
-                <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12 space-y-2 scroll-reveal">
-                    <div class="text-apple-blue text-[10px] sm:text-xs font-bold uppercase tracking-widest">Keunggulan Kami</div>
-                    <h2 class="text-xl sm:text-3xl font-extrabold text-white">Standar Pelayanan Terbaik</h2>
-                    <p class="text-xs sm:text-sm text-apple-textMuted px-4">Kepuasan dan kenyamanan berbelanja Anda adalah prioritas tertinggi kami.</p>
+                <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-2 scroll-reveal">
+                    <div class="text-blue-500 text-[10px] sm:text-xs font-bold uppercase tracking-widest">Kepuasan Pembeli</div>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Apa Kata Pelanggan Kami?</h2>
+                    <p class="text-xs sm:text-sm text-apple-textMuted px-4">Ulasan asli dari pembeli setia yang telah membuktikan kualitas layanan Keno Store.</p>
                 </div>
 
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
-                    
-                    <!-- Feature 1 -->
-                    <div class="p-5 sm:p-6 rounded-[1.25rem] liquid-glass flex items-start gap-4 scroll-reveal">
-                        <div class="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center border border-purple-500/20 text-apple-purple text-base flex-shrink-0">
-                            <i class="fa-solid fa-shield-halved"></i>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-sm sm:text-base font-bold text-white">Garansi Penuh</h3>
-                            <p class="text-apple-textMuted text-[11px] sm:text-xs leading-relaxed">Kami memberikan jaminan garansi penuh selama masa durasi langganan akun aktif.</p>
+                <div class="relative max-w-4xl mx-auto px-4 scroll-reveal">
+                    <div class="overflow-hidden">
+                        <div id="testi-track" class="flex transition-transform duration-500 ease-out">
+                            
+                            <div class="w-full flex-shrink-0 px-2">
+                                <div class="p-6 sm:p-8 rounded-[1.5rem] liquid-glass border border-white/10 text-center space-y-4">
+                                    <div class="flex justify-center text-yellow-400 gap-1 text-sm sm:text-base">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-xs sm:text-base text-slate-200 italic leading-relaxed">
+                                        "Luar biasa cepat prosesnya! Beli Netflix premium 1 bulan langsung dikasih detail akun dalam 4 menit aja. Rekomendasi banget buat yang mau hemat uang jajan."
+                                    </p>
+                                    <div>
+                                        <h4 class="font-extrabold text-white text-xs sm:text-sm">Rian Pradana</h4>
+                                        <p class="text-[9px] sm:text-[10px] text-apple-textMuted font-bold uppercase">Pelanggan Netflix & Spotify</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="w-full flex-shrink-0 px-2">
+                                <div class="p-6 sm:p-8 rounded-[1.5rem] liquid-glass border border-white/10 text-center space-y-4">
+                                    <div class="flex justify-center text-yellow-400 gap-1 text-sm sm:text-base">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-xs sm:text-base text-slate-200 italic leading-relaxed">
+                                        "Admin ramah sekali waktu ditanya tentang garansi Canva Pro yang sempat keluar dari tim. Langsung diganti grup baru hari itu juga tanpa biaya tambahan. Top markotop!"
+                                    </p>
+                                    <div>
+                                        <h4 class="font-extrabold text-white text-xs sm:text-sm">Siti Amelia</h4>
+                                        <p class="text-[9px] sm:text-[10px] text-apple-textMuted font-bold uppercase">Mahasiswi & Desainer Freelance</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="w-full flex-shrink-0 px-2">
+                                <div class="p-6 sm:p-8 rounded-[1.5rem] liquid-glass border border-white/10 text-center space-y-4">
+                                    <div class="flex justify-center text-yellow-400 gap-1 text-sm sm:text-base">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <p class="text-xs sm:text-base text-slate-200 italic leading-relaxed">
+                                        "Awalnya ragu buat beli lisensi Adobe di toko online, ternyata di Keno Store akunnya beneran aman dan orisinal. Sangat puas dengan kecepatan pelayanannya."
+                                    </p>
+                                    <div>
+                                        <h4 class="font-extrabold text-white text-xs sm:text-sm">Budi Hartono</h4>
+                                        <p class="text-[9px] sm:text-[10px] text-apple-textMuted font-bold uppercase">Fotografer Profesional</p>
+                                    </div>
+                                </div>
+                            </div>
+
                         </div>
                     </div>
 
-                    <!-- Feature 2 -->
-                    <div class="p-5 sm:p-6 rounded-[1.25rem] liquid-glass flex items-start gap-4 scroll-reveal">
-                        <div class="w-10 h-10 rounded-xl bg-blue-500/10 flex items-center justify-center border border-blue-500/20 text-apple-blue text-base flex-shrink-0">
-                            <i class="fa-solid fa-bolt"></i>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-sm sm:text-base font-bold text-white">Proses Super Cepat</h3>
-                            <p class="text-apple-textMuted text-[11px] sm:text-xs leading-relaxed">Pengiriman pesanan dikerjakan secara kilat segera setelah pembayaran Anda terverifikasi.</p>
-                        </div>
+                    <div class="flex justify-center gap-3 mt-6">
+                        <button id="testi-prev" class="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 active:scale-90" aria-label="Ulasan Sebelumnya">
+                            <i class="fa-solid fa-arrow-left text-xs"></i>
+                        </button>
+                        <button id="testi-next" class="w-8 h-8 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-slate-300 hover:text-white hover:bg-white/10 active:scale-90" aria-label="Ulasan Berikutnya">
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
                     </div>
-
-                    <!-- Feature 3 -->
-                    <div class="p-5 sm:p-6 rounded-[1.25rem] liquid-glass flex items-start gap-4 scroll-reveal">
-                        <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 text-emerald-400 text-base flex-shrink-0">
-                            <i class="fa-solid fa-tags"></i>
-                        </div>
-                        <div class="space-y-1">
-                            <h3 class="text-sm sm:text-base font-bold text-white">Harga Terjangkau</h3>
-                            <p class="text-apple-textMuted text-[11px] sm:text-xs leading-relaxed">Dapatkan potongan harga langganan yang jauh lebih hemat dibandingkan harga ritel biasa.</p>
-                        </div>
-                    </div>
-
                 </div>
+
             </div>
         </section>
 
-        <section id="faq" class="py-12 sm:py-20 relative z-10">
+        <!-- FAQ -->
+        <section id="faq" class="py-12 sm:py-24 relative z-10">
             <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
                 
-                <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-12 space-y-2 scroll-reveal">
-                    <div class="text-apple-blue text-[10px] sm:text-xs font-bold uppercase tracking-widest">Pertanyaan Umum</div>
-                    <h2 class="text-xl sm:text-3xl font-extrabold text-white">Butuh Informasi Lengkap?</h2>
-                    <p class="text-xs sm:text-sm text-apple-textMuted">Tinjau rangkuman pertanyaan penting seputar sistem pembelian di KenoStore.</p>
+                <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 space-y-2 scroll-reveal">
+                    <div class="text-blue-500 text-[10px] sm:text-xs font-bold uppercase tracking-widest">Pertanyaan Umum</div>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Butuh Informasi Tambahan?</h2>
+                    <p class="text-xs sm:text-sm text-apple-textMuted">Berikut jawaban lengkap dari aneka pertanyaan yang paling sering diajukan pembeli.</p>
                 </div>
 
-                <div class="space-y-3">
+                <div class="space-y-4">
                     
-                    <!-- FAQ Item 1 -->
-                    <div class="rounded-xl bg-white/[0.02] border border-white/5 overflow-hidden transition-all duration-300 scroll-reveal">
-                        <button class="faq-toggle w-full px-4 py-3.5 text-left font-bold text-white flex items-center justify-between gap-4 text-xs sm:text-sm" data-id="faq1">
-                            <span>Bagaimana cara melakukan pembelian?</span>
-                            <span class="faq-icon transition-transform duration-300"><i class="fa-solid fa-chevron-down text-apple-textMuted text-[10px]"></i></span>
+                    <div class="rounded-2xl bg-white/[0.02] border border-white/5 overflow-hidden transition-all duration-300 scroll-reveal">
+                        <button class="faq-toggle w-full px-5 py-4 text-left font-bold text-white flex items-center justify-between gap-4 text-xs sm:text-sm" data-id="faq1">
+                            <span>Bagaimana cara kerja sistem pemesanan online di sini?</span>
+                            <span class="faq-icon transition-transform duration-300 text-apple-textMuted text-xs"><i class="fa-solid fa-chevron-down"></i></span>
                         </button>
-                        <div id="faq1" class="faq-content hidden px-4 pb-4 text-[11px] sm:text-xs text-apple-textMuted leading-relaxed">
-                            Pilih aplikasi yang Anda inginkan dari katalog, buka detail paket, klik tombol "Beli Sekarang" untuk otomatis menyalin draf pesanan dan terhubung langsung ke WhatsApp Admin kami.
+                        <div id="faq1" class="faq-content hidden px-5 pb-5 text-[11px] sm:text-xs text-apple-textMuted leading-relaxed">
+                            Sangat mudah! Anda cukup menjelajahi katalog kami, pilih paket durasi aplikasi yang Anda butuhkan, tambahkan ke keranjang belanja jika ingin memesan beberapa akun sekaligus, lalu klik checkout. Sistem akan mengarahkan Anda ke WhatsApp dengan draft pesanan yang tersusun rapi untuk langsung diselesaikan bersama admin.
                         </div>
                     </div>
 
-                    <!-- FAQ Item 2 -->
-                    <div class="rounded-xl bg-white/[0.02] border border-white/5 overflow-hidden transition-all duration-300 scroll-reveal">
-                        <button class="faq-toggle w-full px-4 py-3.5 text-left font-bold text-white flex items-center justify-between gap-4 text-xs sm:text-sm" data-id="faq2">
-                            <span>Metode pembayaran apa saja yang didukung?</span>
-                            <span class="faq-icon transition-transform duration-300"><i class="fa-solid fa-chevron-down text-apple-textMuted text-[10px]"></i></span>
+                    <div class="rounded-2xl bg-white/[0.02] border border-white/5 overflow-hidden transition-all duration-300 scroll-reveal">
+                        <button class="faq-toggle w-full px-5 py-4 text-left font-bold text-white flex items-center justify-between gap-4 text-xs sm:text-sm" data-id="faq2">
+                            <span>Apakah metode pembayaran didukung penuh via QRIS dan Bank?</span>
+                            <span class="faq-icon transition-transform duration-300 text-apple-textMuted text-xs"><i class="fa-solid fa-chevron-down"></i></span>
                         </button>
-                        <div id="faq2" class="faq-content hidden px-4 pb-4 text-[11px] sm:text-xs text-apple-textMuted leading-relaxed">
-                            Kami menerima transfer antar bank di Indonesia (BCA, Mandiri, BNI, BRI), aneka dompet digital populer (DANA, OVO, GoPay, ShopeePay), serta pembayaran mudah via QRIS.
+                        <div id="faq2" class="faq-content hidden px-5 pb-5 text-[11px] sm:text-xs text-apple-textMuted leading-relaxed">
+                            Betul sekali. Keno Store mendukung penuh semua jenis pembayaran populer di Indonesia mulai dari pemindaian praktis satu kode QRIS untuk seluruh dompet digital serta transfer ke bank lokal ternama.
                         </div>
                     </div>
 
-                    <!-- FAQ Item 3 -->
-                    <div class="rounded-xl bg-white/[0.02] border border-white/5 overflow-hidden transition-all duration-300 scroll-reveal">
-                        <button class="faq-toggle w-full px-4 py-3.5 text-left font-bold text-white flex items-center justify-between gap-4 text-xs sm:text-sm" data-id="faq3">
-                            <span>Bagaimana kebijakan jaminan garansi?</span>
-                            <span class="faq-icon transition-transform duration-300"><i class="fa-solid fa-chevron-down text-apple-textMuted text-[10px]"></i></span>
+                    <div class="rounded-2xl bg-white/[0.02] border border-white/5 overflow-hidden transition-all duration-300 scroll-reveal">
+                        <button class="faq-toggle w-full px-5 py-4 text-left font-bold text-white flex items-center justify-between gap-4 text-xs sm:text-sm" data-id="faq3">
+                            <span>Bagaimana proses klaim jika akun saya bermasalah?</span>
+                            <span class="faq-icon transition-transform duration-300 text-apple-textMuted text-xs"><i class="fa-solid fa-chevron-down"></i></span>
                         </button>
-                        <div id="faq3" class="faq-content hidden px-4 pb-4 text-[11px] sm:text-xs text-apple-textMuted leading-relaxed">
-                            Seluruh akun mendapatkan jaminan proteksi penuh. Apabila terjadi kendala pemblokiran atau ketidakaktifan masa tayang, tim admin kami akan memulihkan atau melakukan penggantian kredensial secepatnya tanpa pungutan biaya tambahan.
+                        <div id="faq3" class="faq-content hidden px-5 pb-5 text-[11px] sm:text-xs text-apple-textMuted leading-relaxed">
+                            Kami memberikan jaminan garansi penuh selama masa aktif berlangganan. Jika Anda mengalami kendala seperti akun keluar sendiri atau salah kata sandi, hubungi admin via WhatsApp kami, beritahukan nomor pesanan Anda, dan tim kami akan segera memperbaiki atau memberikan kredensial pengganti yang baru secara gratis.
                         </div>
                     </div>
 
@@ -569,82 +630,69 @@
             </div>
         </section>
 
-        <section id="kontak" class="py-12 sm:py-20 relative z-10 bg-white/[0.01] border-t border-white/5">
+        <!-- KONTAK -->
+        <section id="kontak" class="py-12 sm:py-24 relative z-10 bg-white/[0.01] border-t border-white/5">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
-                <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-12 items-stretch">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
                     
-                    <!-- Contact Info -->
-                    <div class="lg:col-span-5 flex flex-col justify-between p-5 sm:p-8 rounded-2xl liquid-glass scroll-reveal">
-                        <div class="space-y-4">
-                            <div class="space-y-1">
-                                <span class="text-apple-blue text-[10px] font-bold uppercase tracking-widest">Hubungi Kami</span>
-                                <h2 class="text-lg sm:text-2xl font-extrabold text-white">Hubungi Admin Kami</h2>
-                                <p class="text-apple-textMuted text-xs leading-relaxed">Hubungi kontak layanan resmi kami untuk konsultasi pemilihan paket, ketersediaan khusus, atau pengajuan klaim garansi produk digital Anda.</p>
+                    <div class="lg:col-span-5 flex flex-col justify-between p-6 sm:p-8 rounded-2xl liquid-glass scroll-reveal">
+                        <div class="space-y-6">
+                            <div class="space-y-2">
+                                <span class="text-blue-500 text-[10px] font-bold uppercase tracking-widest">Informasi Kontak</span>
+                                <h2 class="text-xl sm:text-3xl font-extrabold text-white">Hubungi Kami</h2>
+                                <p class="text-apple-textMuted text-xs leading-relaxed">Tim dukungan pelanggan kami siap membantu Anda menjawab berbagai konsultasi pembelian, pertanyaan metode pembayaran, hingga kendala teknis garansi setiap hari.</p>
                             </div>
 
-                            <div class="space-y-3 pt-2">
-                                <!-- Link 1 -->
-                                <!-- <div class="flex items-center gap-3">
-                                    <div class="w-9 h-9 rounded-lg bg-white/5 flex items-center justify-center border border-white/10 text-white flex-shrink-0">
-                                        <i class="fa-solid fa-envelope text-xs"></i>
+                            <div class="space-y-4 pt-2">
+                                <div class="flex items-center gap-4 group">
+                                    <div class="w-10 h-10 rounded-xl bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 text-emerald-400 flex-shrink-0 group-hover:scale-110 transition-transform">
+                                        <i class="fa-brands fa-whatsapp text-lg"></i>
                                     </div>
                                     <div class="text-[11px] sm:text-xs">
-                                        <p class="text-apple-textMuted font-semibold">Email Layanan</p>
-                                        <a href="mailto:support@KenoStore.com" class="text-slate-200 hover:text-apple-blue transition-colors font-bold break-all">support@KenoStore.com</a>
-                                    </div>
-                                </div> -->
-                                <!-- Link 2 -->
-                                <div class="flex items-center gap-3">
-                                    <div class="w-9 h-9 rounded-lg bg-emerald-500/10 flex items-center justify-center border border-emerald-500/20 text-emerald-400 flex-shrink-0">
-                                        <i class="fa-brands fa-whatsapp text-sm"></i>
-                                    </div>
-                                    <div class="text-[11px] sm:text-xs">
-                                        <p class="text-apple-textMuted font-semibold">WhatsApp Resmi</p>
-                                        <a href="https://wa.me/6285117108969" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-emerald-400 transition-colors font-bold">+62 851-1710-8969</a>
+                                        <p class="text-apple-textMuted font-semibold">Saluran WhatsApp</p>
+                                        <a href="https://wa.me/6285117108969" target="_blank" rel="noopener noreferrer" class="text-slate-100 hover:text-emerald-400 transition-colors font-bold">+62 851-1710-8969</a>
                                     </div>
                                 </div>
                             </div>
                         </div>
 
-                        <!-- Social Media Links -->
-                        <div class="pt-4 border-t border-white/5 space-y-2 mt-4">
-                            <p class="text-[9px] font-bold text-apple-textMuted uppercase tracking-widest">Ikuti Media Sosial</p>
-                            <div class="flex gap-2">
-                                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="w-8.5 h-8.5 rounded-full bg-white/5 text-slate-300 hover:text-white flex items-center justify-center border border-white/5" aria-label="Instagram">
-                                    <i class="fa-brands fa-instagram text-xs"></i>
+                        <div class="pt-6 border-t border-white/5 space-y-3 mt-6">
+                            <p class="text-[9px] font-bold text-apple-textMuted uppercase tracking-widest">Ikuti Saluran Media Sosial Kami</p>
+                            <div class="flex gap-2.5">
+                                <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/5 text-slate-300 hover:text-white flex items-center justify-center border border-white/5 hover:bg-white/10 transition-all" aria-label="Kunjungi Instagram">
+                                    <i class="fa-brands fa-instagram text-sm"></i>
                                 </a>
-                                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="w-8.5 h-8.5 rounded-full bg-white/5 text-slate-300 hover:text-white flex items-center justify-center border border-white/5" aria-label="Facebook">
-                                    <i class="fa-brands fa-facebook-f text-xs"></i>
+                                <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white/5 text-slate-300 hover:text-white flex items-center justify-center border border-white/5 hover:bg-white/10 transition-all" aria-label="Kunjungi Facebook">
+                                    <i class="fa-brands fa-facebook-f text-sm"></i>
                                 </a>
                             </div>
                         </div>
                     </div>
 
-                    <!-- Simple tactile Touch Form -->
-                    <div class="lg:col-span-7 p-5 sm:p-8 rounded-2xl liquid-glass flex flex-col justify-center scroll-reveal">
-                        <h3 class="text-sm sm:text-base font-bold text-white mb-3">Kirim Pesan Langsung</h3>
-                        <form id="contact-form" class="space-y-3">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                                <div class="space-y-1">
-                                    <label for="name" class="text-[9px] font-bold text-apple-textMuted uppercase">Nama Lengkap</label>
-                                    <input type="text" id="name" required class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="Masukkan nama">
+                    <div class="lg:col-span-7 p-6 sm:p-8 rounded-2xl liquid-glass flex flex-col justify-center scroll-reveal">
+                        <h3 class="text-base sm:text-lg font-bold text-white mb-4">Kirim Pesan Langsung ke Email</h3>
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div class="space-y-1.5">
+                                    <label for="name" class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Nama</label>
+                                    <input type="text" id="name" required class="w-full px-4 py-2.5 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white placeholder:text-apple-textMuted/50" placeholder="Contoh: Rian Pradana">
                                 </div>
-                                <div class="space-y-1">
-                                    <label for="email" class="text-[9px] font-bold text-apple-textMuted uppercase">Email</label>
-                                    <input type="email" id="email" required class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="nama@email.com">
+                                <div class="space-y-1.5">
+                                    <label for="email" class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Alamat Email</label>
+                                    <input type="email" id="email" required class="w-full px-4 py-2.5 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white placeholder:text-apple-textMuted/50" placeholder="Contoh: rian@email.com">
                                 </div>
                             </div>
-                            <div class="space-y-1">
-                                <label for="subject" class="text-[9px] font-bold text-apple-textMuted uppercase">Subjek</label>
-                                <input type="text" id="subject" required class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="Subjek kendala / penawaran">
+                            <div class="space-y-1.5">
+                                <label for="subject" class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Subjek Pesan</label>
+                                <input type="text" id="subject" required class="w-full px-4 py-2.5 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white placeholder:text-apple-textMuted/50" placeholder="Contoh: Tanya Layanan Custom / Klaim Garansi">
                             </div>
-                            <div class="space-y-1">
-                                <label for="message" class="text-[9px] font-bold text-apple-textMuted uppercase">Isi Pesan</label>
-                                <textarea id="message" rows="3" required class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="Ketik rincian pesan Anda..."></textarea>
+                            <div class="space-y-1.5">
+                                <label for="message" class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Isi Rincian Pesan</label>
+                                <textarea id="message" rows="3" required class="w-full px-4 py-2.5 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white placeholder:text-apple-textMuted/50" placeholder="Tuliskan detail keluhan, pertanyaan, atau penawaran Anda di sini..."></textarea>
                             </div>
-                            <button type="submit" class="w-full py-2.5 rounded-full bg-apple-blue hover:bg-blue-600 text-white font-bold text-xs tracking-tight transition-transform active:scale-95 shadow-md flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-paper-plane text-[9px]"></i> Kirim Pesan Email
+                            <button type="submit" class="w-full py-3.5 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-bold text-xs tracking-tight transition-transform active:scale-95 shadow-md shadow-blue-500/15 flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-paper-plane text-[9px]"></i> Kirim Pesan Sekarang
                             </button>
                         </form>
                     </div>
@@ -654,141 +702,350 @@
             </div>
         </section>
 
-        <footer class="bg-apple-black border-t border-white/5 relative z-10 py-10 mt-auto">
+        <!-- FOOTER -->
+        <footer class="bg-apple-black border-t border-white/5 relative z-10 py-12 mt-auto">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center sm:text-left">
-                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
                     
-                    <div class="space-y-3">
-                        <a href="#home" class="flex items-center justify-center sm:justify-start gap-2 text-base font-extrabold text-white">
-                            <i class="fa-solid fa-crown text-apple-blue"></i>
+                    <div class="space-y-4">
+                        <a href="#home" class="flex items-center justify-center sm:justify-start gap-2 text-lg font-extrabold text-white">
+                            <span class="p-1 rounded bg-blue-600 text-white flex items-center justify-center">
+                                <i class="fa-solid fa-crown text-xs"></i>
+                            </span>
                             <span>Keno Store</span>
                         </a>
-                        <p class="text-[11px] text-apple-textMuted leading-relaxed">Penyedia lisensi dan akun aplikasi premium digital terpercaya dengan jaminan pelayanan prima & bergaransi.</p>
+                        <!-- <p class="text-[11px] text-apple-textMuted leading-relaxed">Penyedia resmi lisensi aplikasi digital premium dan top up game terpercaya. Memberikan proteksi garansi purna jual penuh dengan harga bersahabat.</p> -->
                     </div>
 
-                    <div class="space-y-2">
-                        <h4 class="text-[10px] font-bold text-white uppercase tracking-widest">Navigasi</h4>
-                        <ul class="space-y-1 text-[11px] text-apple-textMuted">
+                    <div class="space-y-3">
+                        <h4 class="text-[10px] font-bold text-white uppercase tracking-widest">Navigasi Utama</h4>
+                        <ul class="space-y-2 text-[11px] text-apple-textMuted">
                             <li><a href="#home" class="hover:text-white transition-colors">Beranda</a></li>
                             <li><a href="#produk" class="hover:text-white transition-colors">Katalog Aplikasi</a></li>
-                            <li><a href="#fitur" class="hover:text-white transition-colors">Fitur Layanan</a></li>
+                            <li><a href="#testimoni" class="hover:text-white transition-colors">Ulasan Pelanggan</a></li>
                         </ul>
                     </div>
 
-                    <div class="space-y-2">
-                        <h4 class="text-[10px] font-bold text-white uppercase tracking-widest">Kebijakan</h4>
-                        <ul class="space-y-1 text-[11px] text-apple-textMuted">
-                            <li><a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan</a></li>
-                            <li><a href="#" class="hover:text-white transition-colors">Ketentuan Garansi</a></li>
+                    <div class="space-y-3">
+                        <h4 class="text-[10px] font-bold text-white uppercase tracking-widest">Kebijakan Belanja</h4>
+                        <ul class="space-y-2 text-[11px] text-apple-textMuted">
+                            <li><a href="#" class="hover:text-white transition-colors">Syarat & Ketentuan Layanan</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Ketentuan & Syarat Garansi</a></li>
+                            <li><a href="#" class="hover:text-white transition-colors">Kebijakan Privasi Data</a></li>
                         </ul>
                     </div>
 
-                    <div class="space-y-2.5">
-                        <h4 class="text-[10px] font-bold text-white uppercase tracking-widest">Info Promo</h4>
-                        <p class="text-[11px] text-apple-textMuted leading-relaxed">Dapatkan potongan khusus untuk pelanggan baru.</p>
+                    <div class="space-y-3">
+                        <h4 class="text-[10px] font-bold text-white uppercase tracking-widest">Berita & Promo</h4>
+                        <p class="text-[11px] text-apple-textMuted leading-relaxed">Masukkan alamat email Anda untuk menerima informasi diskon khusus pelanggan baru.</p>
                         <div class="flex gap-1.5 max-w-sm mx-auto sm:mx-0">
-                            <input type="email" id="promo-email" placeholder="Email Anda" class="w-full px-3 py-1.5 bg-white/5 border border-white/10 rounded-full text-[11px] text-white focus:outline-none focus:border-apple-blue transition-all">
-                            <button id="promo-btn" class="px-3 py-1.5 bg-white text-apple-black text-[11px] font-bold rounded-full transition-transform active:scale-95">Ikut</button>
+                            <input type="email" id="promo-email" placeholder="Alamat Email Anda" class="w-full px-4 py-2 bg-white/5 border border-white/10 rounded-full text-[11px] text-white focus:outline-none focus:border-apple-blue transition-all placeholder:text-apple-textMuted/40">
+                            <button id="promo-btn" class="px-4 py-2 bg-white text-apple-black text-[11px] font-bold rounded-full transition-transform active:scale-95">Daftar</button>
                         </div>
                     </div>
 
                 </div>
 
-                <div class="mt-8 pt-6 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-3 text-[10px] text-apple-textMuted">
-                    <p>&copy; 2026 KenoStore. All rights reserved.</p>
+                <div class="mt-10 pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between gap-4 text-[10px] text-apple-textMuted">
+                    <p>&copy; 2026 KenoStore. Seluruh Hak Cipta Dilindungi.</p>
+                    <p class="flex items-center gap-1"><i class="fa-solid fa-lock text-emerald-400"></i> Koneksi Enkripsi SSL Amankan Transaksi Anda</p>
                 </div>
             </div>
         </footer>
 
-    </div> <!-- END OF MASTER WRAPPER -->
+    </div>
 
 
-    <!-- MODAL OVERLAY: Kept outside master wrapper to float on viewport -->
+    <!-- MODAL DETAIL PRODUK -->
     <div id="product-modal" class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/85 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
-        <!-- Dialog box behaves as drawer from bottom on mobile and floating modal on tablet+ -->
-        <div class="w-full sm:max-w-lg rounded-t-[1.75rem] sm:rounded-[2rem] liquid-glass overflow-hidden shadow-2xl relative transform translate-y-full sm:translate-y-0 sm:scale-95 transition-transform duration-300 flex flex-col max-h-[85vh] sm:max-h-[90vh]" id="modal-content">
+        <div class="w-full sm:max-w-lg rounded-t-[2rem] sm:rounded-[2rem] liquid-glass overflow-hidden shadow-2xl relative transform translate-y-full sm:translate-y-0 sm:scale-95 transition-transform duration-300 flex flex-col max-h-[85vh] sm:max-h-[90vh]" id="modal-content">
             
-            <!-- Handle indicator for mobile drawer drag affordance -->
             <div class="w-12 h-1.5 rounded-full bg-white/10 mx-auto mt-3 mb-1 sm:hidden"></div>
 
-            <!-- Modal Header -->
-            <div class="p-4 sm:p-6 border-b border-white/5 flex items-start justify-between flex-shrink-0">
-                <div class="flex items-center gap-3">
-                    <div id="modal-logo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center text-white font-extrabold text-lg shadow-lg"></div>
+            <!-- Bagian Atas Modal -->
+            <div class="p-5 sm:p-6 border-b border-white/5 flex items-start justify-between flex-shrink-0">
+                <div class="flex items-center gap-3.5">
+                    <div id="modal-logo" class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center text-white font-extrabold text-base sm:text-lg shadow-lg"></div>
                     <div>
-                        <span id="modal-category" class="text-[9px] font-bold text-apple-blue uppercase tracking-widest">Kategori</span>
+                        <span id="modal-category" class="text-[9px] font-bold text-blue-400 uppercase tracking-widest">Kategori</span>
                         <h3 id="modal-title" class="text-sm sm:text-base font-black text-white leading-tight">Nama Aplikasi</h3>
                     </div>
                 </div>
-                <button id="close-modal" class="w-7 h-7 rounded-full bg-white/5 text-slate-400 hover:text-white flex items-center justify-center border border-white/5" aria-label="Close">
+                <button id="close-modal" class="w-7 h-7 rounded-full bg-white/5 text-slate-400 hover:text-white flex items-center justify-center border border-white/5" aria-label="Tutup">
                     <i class="fa-solid fa-xmark text-xs"></i>
                 </button>
             </div>
 
-            <!-- Modal Body (Optimized Scroll View on Mobile Viewport) -->
-            <div class="p-4 sm:p-6 space-y-4 overflow-y-auto flex-1">
+            <!-- Isi Modal -->
+            <div class="p-5 sm:p-6 space-y-4 overflow-y-auto flex-1 no-scrollbar">
                 <div class="space-y-1">
-                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Deskripsi Singkat</h4>
-                    <p id="modal-desc" class="text-xs text-slate-300 leading-relaxed font-medium">Informasi produk premium lengkap terpercaya.</p>
+                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Deskripsi Layanan</h4>
+                    <p id="modal-desc" class="text-xs text-slate-300 leading-relaxed font-medium">Detail informasi tentang layanan ini.</p>
                 </div>
 
-                <!-- Custom Pack selector -->
                 <div class="space-y-2">
-                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider"><i class="fa-solid fa-cubes text-apple-blue mr-1.5"></i> Pilih Paket Layanan</h4>
-                    <div id="modal-tiers" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                        <!-- Render tiers list -->
+                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider"><i class="fa-solid fa-cubes text-blue-500 mr-1.5"></i> Pilih Paket Akun</h4>
+                    <div id="modal-tiers" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <!-- Dimuat otomatis -->
                     </div>
                 </div>
 
-                <!-- Custom options duration chip selector -->
                 <div class="space-y-2">
-                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider"><i class="fa-solid fa-clock text-apple-blue mr-1.5"></i> Pilih Durasi / Tipe</h4>
-                    <div id="modal-options" class="flex flex-wrap gap-1.5">
-                        <!-- Render option duration chips -->
+                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider"><i class="fa-solid fa-clock text-blue-500 mr-1.5"></i> Pilih Durasi / Tipe Layanan</h4>
+                    <div id="modal-options" class="flex flex-wrap gap-2">
+                        <!-- Dimuat otomatis -->
                     </div>
                 </div>
 
-                <!-- Mobile Responsive Live Pricing Badge -->
-                <div class="p-3.5 rounded-xl bg-white/[0.02] border border-white/5 flex items-center justify-between gap-2 flex-shrink-0">
+                <div class="p-4 rounded-2xl bg-white/[0.02] border border-white/5 flex items-center justify-between gap-2 flex-shrink-0">
                     <div>
-                        <p class="text-[8px] text-apple-textMuted uppercase font-bold tracking-wider">Total Pembayaran</p>
-                        <p id="modal-price" class="text-base sm:text-lg font-black text-white">Rp 0</p>
+                        <p class="text-[8px] text-apple-textMuted uppercase font-bold tracking-wider">Harga Satuan</p>
+                        <p id="modal-price" class="text-lg sm:text-xl font-black text-white">Rp 0</p>
                     </div>
                     <span id="modal-status-badge" class="px-2.5 py-0.5 rounded-full text-[9px] font-bold flex items-center gap-1 border"></span>
                 </div>
             </div>
 
-            <!-- Modal Footer (Tactile tap targets fixed at base) -->
-            <div class="p-4 sm:p-6 border-t border-white/5 bg-white/[0.01] flex gap-2 flex-shrink-0 pb-6 sm:pb-6">
-                <button id="modal-cancel" class="flex-1 py-3 rounded-full bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white font-bold text-xs border border-white/5">
-                    Kembali
+            <!-- Kaki Modal -->
+            <div class="p-5 sm:p-6 border-t border-white/5 bg-white/[0.01] flex gap-2.5 flex-shrink-0 pb-6 sm:pb-6">
+                <button id="modal-add-cart-btn" class="flex-1 py-3.5 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white font-bold text-xs border border-white/5 transition-transform active:scale-95 flex items-center justify-center gap-1.5">
+                    <i class="fa-solid fa-cart-plus text-xs"></i> Masuk Keranjang
                 </button>
-                <a id="modal-buy-btn" href="#" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 rounded-full bg-apple-blue hover:bg-blue-600 text-white font-bold text-xs text-center shadow-lg flex items-center justify-center gap-1.5 transition-transform active:scale-95">
-                    <i class="fa-brands fa-whatsapp text-sm"></i> Beli Sekarang
-                </a>
+                <button id="modal-instant-pay-btn" class="flex-1 py-3.5 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-xs text-center shadow-lg shadow-blue-500/15 flex items-center justify-center gap-1.5 transition-transform active:scale-95">
+                    <i class="fa-solid fa-wallet text-xs"></i> Bayar Sekarang
+                </button>
             </div>
 
         </div>
     </div>
 
-    <!-- FLOATING ACTIONS: Strictly contained elements using viewport constraints -->
-    <div class="fixed bottom-4 right-4 z-30 flex flex-col gap-2">
-        <!-- Top Scroll Button -->
-        <button id="back-to-top" class="w-10 h-10 rounded-full bg-white/5 text-slate-300 hover:text-white flex items-center justify-center border border-white/10 opacity-0 pointer-events-none transition-all active:scale-90" aria-label="Back to Top">
+    <!-- MODAL SIMULATOR PEMBAYARAN DAN NOTA TRANSAKSI -->
+    <div id="payment-modal" class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 bg-black/90 backdrop-blur-md hidden opacity-0 transition-opacity duration-300">
+        <div class="w-full sm:max-w-md rounded-t-[2rem] sm:rounded-[2rem] liquid-glass overflow-hidden shadow-2xl relative transform translate-y-full sm:translate-y-0 sm:scale-95 transition-transform duration-300 flex flex-col max-h-[90vh]" id="pay-modal-content">
+            
+            <div class="p-5 border-b border-white/5 flex items-center justify-between">
+                <h3 class="text-sm sm:text-base font-black text-white flex items-center gap-2" id="pay-modal-title-text">
+                    <i class="fa-solid fa-receipt text-blue-500"></i> Nota Pembayaran Keno Store
+                </h3>
+                <button id="close-pay-modal" class="w-7 h-7 rounded-full bg-white/5 text-slate-400 hover:text-white flex items-center justify-center border border-white/5">
+                    <i class="fa-solid fa-xmark text-xs"></i>
+                </button>
+            </div>
+
+            <!-- STEP 1: FORM PENGISIAN DATA PEMBELI -->
+            <div id="pay-step-form" class="p-5 space-y-4 overflow-y-auto no-scrollbar flex-1">
+                <p class="text-[10px] text-apple-textMuted uppercase font-bold tracking-wider">Silakan isi data pengiriman akun Anda terlebih dahulu</p>
+                <div class="space-y-3">
+                    <div class="space-y-1">
+                        <label for="buyer-name" class="text-[9px] font-bold text-apple-textMuted uppercase">Nama</label>
+                        <input type="text" id="buyer-name" required class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="Masukkan nama Anda">
+                    </div>
+                    <div class="space-y-1">
+                        <label for="buyer-phone" class="text-[9px] font-bold text-apple-textMuted uppercase">No. WhatsApp Aktif</label>
+                        <input type="tel" id="buyer-phone" required class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="Contoh: 08123456789">
+                    </div>
+                    <div class="space-y-1">
+                        <label for="buyer-notes" class="text-[9px] font-bold text-apple-textMuted uppercase">Detail Email / Catatan / ID Game</label>
+                        <textarea id="buyer-notes" rows="2" class="w-full px-3.5 py-2 bg-white/5 border border-white/10 rounded-xl focus:outline-none focus:border-apple-blue text-xs text-white" placeholder="Masukkan ID & server game, atau alamat email Anda untuk akun premium"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STEP 2: METODE PEMBAYARAN DAN QRIS -->
+            <div id="pay-step-qr" class="p-5 space-y-4 overflow-y-auto no-scrollbar flex-1 hidden">
+                <div class="text-center p-4 rounded-2xl bg-white/[0.02] border border-white/5 space-y-3">
+                    <p class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Silakan Pindai atau Kirim Pembayaran</p>
+                    
+                    <div class="w-36 h-36 mx-auto bg-white p-2 rounded-xl flex items-center justify-center shadow-lg relative overflow-hidden">
+                        <!-- Tautan QRIS toko Anda. Ganti isi atribut src dengan URL gambar QRIS asli Anda -->
+                        <img id="qris-img-src" src="qris.png" alt="QRIS Keno Store" class="w-full h-full object-contain">
+                    </div>
+
+                    <div class="space-y-1">
+                        <p class="text-xs font-bold text-white">QRIS</p>
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <h4 class="text-[9px] font-bold text-apple-textMuted uppercase tracking-wider">Rincian Belanja</h4>
+                    <div id="pay-invoice-items" class="space-y-2">
+                        <!-- Dimuat dinamis -->
+                    </div>
+                    <div class="h-px bg-white/5"></div>
+                    <div class="flex justify-between items-center text-xs font-bold text-white pt-1">
+                        <span>Total Pembayaran</span>
+                        <span id="pay-invoice-total" class="text-blue-400">Rp 0</span>
+                    </div>
+                </div>
+
+                <div class="p-3 rounded-xl bg-blue-500/5 border border-blue-500/10 flex items-center justify-between">
+                    <div>
+                        <p class="text-[8px] text-apple-textMuted uppercase font-bold">Kode Transaksi</p>
+                        <p id="pay-order-id" class="text-xs font-bold text-blue-400">KS-2026-XXXX</p>
+                    </div>
+                    <button onclick="salinKodeTransaksi()" class="text-[10px] text-slate-300 hover:text-white bg-white/5 hover:bg-white/10 px-2.5 py-1 rounded-lg border border-white/5 active:scale-95">
+                        <i class="fa-solid fa-copy mr-1"></i> Salin
+                    </button>
+                </div>
+            </div>
+
+            <!-- Kaki Modal Transaksi -->
+            <div class="p-5 border-t border-white/5 bg-white/[0.01]" id="pay-modal-footer">
+                <button id="pay-btn-next-step" class="w-full py-3.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs text-center shadow-lg flex items-center justify-center gap-2 transition-transform active:scale-95">
+                    Lanjutkan ke Pembayaran <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </button>
+                <button id="pay-confirm-wa-btn" class="w-full py-3.5 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-xs text-center shadow-lg shadow-emerald-500/20 flex items-center justify-center gap-2 transition-transform active:scale-95 hidden">
+                    <i class="fa-brands fa-whatsapp text-sm"></i> Kirim Konfirmasi ke WhatsApp
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+
+    <!-- MODAL TRANSAKSI BERHASIL -->
+    <div id="success-modal" class="fixed inset-0 z-[60] flex items-center justify-center p-4 bg-black/95 backdrop-blur-md hidden opacity-0 transition-opacity duration-500">
+        <div id="success-modal-content" class="w-full max-w-sm rounded-[2rem] overflow-hidden shadow-2xl relative transform scale-75 transition-all duration-500 flex flex-col" style="background: linear-gradient(145deg, #0a0a14 0%, #0d0d1f 100%); border: 1px solid rgba(255,255,255,0.08);">
+
+            <!-- Animasi Confetti Canvas -->
+            <canvas id="confetti-canvas" class="absolute inset-0 w-full h-full pointer-events-none rounded-[2rem]"></canvas>
+
+            <!-- Konten Utama -->
+            <div class="relative z-10 flex flex-col items-center text-center p-8 space-y-5">
+
+                <!-- Animasi Ikon Centang -->
+                <div class="relative">
+                    <div id="success-ring" class="w-24 h-24 rounded-full flex items-center justify-center" style="background: radial-gradient(circle, rgba(16,185,129,0.15) 0%, rgba(16,185,129,0.03) 70%); border: 2px solid rgba(16,185,129,0.3);">
+                        <div class="w-16 h-16 rounded-full bg-emerald-500 flex items-center justify-center shadow-lg shadow-emerald-500/40" style="animation: successPop 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) 0.2s both;">
+                            <i class="fa-solid fa-check text-white text-2xl"></i>
+                        </div>
+                    </div>
+                    <!-- Ring animasi -->
+                    <div class="absolute inset-0 rounded-full border-2 border-emerald-400/30" style="animation: ringPulse 2s ease-out 0.4s infinite;"></div>
+                </div>
+
+                <div class="space-y-1.5">
+                    <h2 class="text-xl font-black text-white">Pesanan Berhasil! 🎉</h2>
+                    <p class="text-xs text-slate-400 leading-relaxed">Terima kasih telah berbelanja di Keno Store.<br>Tim kami akan segera memproses pesanan Anda.</p>
+                </div>
+
+                <!-- Struk Mini -->
+                <div id="success-receipt" class="w-full rounded-2xl p-4 space-y-3 text-left" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.06);">
+                    <div class="flex items-center justify-between border-b border-white/5 pb-2 mb-1">
+                        <div class="flex items-center gap-2">
+                            <span class="p-1 rounded bg-blue-600"><i class="fa-solid fa-crown text-white text-[9px]"></i></span>
+                            <span class="text-[10px] font-black text-white">Keno Store</span>
+                        </div>
+                        <span class="text-[9px] text-slate-500" id="success-date"></span>
+                    </div>
+                    <div class="space-y-1.5" id="success-items-list"></div>
+                    <div class="border-t border-dashed border-white/10 pt-2 flex justify-between items-center">
+                        <span class="text-[10px] font-bold text-slate-400">Total Pembayaran</span>
+                        <span class="text-sm font-black text-emerald-400" id="success-total"></span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[9px] text-slate-500">Kode Transaksi</span>
+                        <span class="text-[9px] font-bold text-blue-400" id="success-order-id"></span>
+                    </div>
+                    <div class="flex justify-between items-center">
+                        <span class="text-[9px] text-slate-500">Status</span>
+                        <span class="text-[9px] font-bold text-emerald-400 flex items-center gap-1"><i class="fa-solid fa-circle-check"></i> Dikonfirmasi</span>
+                    </div>
+                </div>
+
+                <!-- Tombol Aksi -->
+                <div class="w-full space-y-2.5 pt-1">
+                    <button onclick="cetakStruk()" class="w-full py-3 rounded-full text-xs font-bold text-white flex items-center justify-center gap-2 transition-transform active:scale-95" style="background: linear-gradient(135deg, #2563eb, #4f46e5); box-shadow: 0 4px 20px rgba(37,99,235,0.3);">
+                        <i class="fa-solid fa-print text-[10px]"></i> Cetak / Simpan Struk
+                    </button>
+                    <button onclick="backToHome()" class="w-full py-3 rounded-full text-xs font-bold text-slate-300 hover:text-white transition-all active:scale-95" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);">
+                        <i class="fa-solid fa-house text-[10px] mr-1.5"></i> Kembali ke Beranda
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <!-- Style untuk animasi sukses -->
+    <style>
+        @keyframes successPop {
+            from { transform: scale(0); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+        @keyframes ringPulse {
+            0% { transform: scale(1); opacity: 0.6; }
+            100% { transform: scale(1.5); opacity: 0; }
+        }
+        @media print {
+            body * { visibility: hidden !important; }
+            #print-area, #print-area * { visibility: visible !important; }
+            #print-area { 
+                position: fixed !important; 
+                inset: 0 !important; 
+                background: white !important; 
+                color: black !important; 
+                padding: 32px !important;
+                display: flex !important;
+                flex-direction: column !important;
+                align-items: center !important;
+            }
+        }
+    </style>
+
+    <!-- Area Cetak Tersembunyi -->
+    <div id="print-area" class="hidden"></div>
+
+    <!-- DRAWER KERANJANG BELANJA -->
+    <div id="cart-drawer" class="fixed inset-y-0 right-0 z-50 w-full sm:w-96 bg-apple-black/95 backdrop-blur-2xl border-l border-white/10 shadow-2xl transform translate-x-full transition-transform duration-300 flex flex-col">
+        <div class="p-5 border-b border-white/5 flex items-center justify-between">
+            <h3 class="text-sm sm:text-base font-black text-white flex items-center gap-2"><i class="fa-solid fa-shopping-cart text-blue-500"></i> Keranjang Belanja <span id="cart-drawer-count" class="text-xs text-apple-textMuted">(0)</span></h3>
+            <button id="close-cart-btn" class="w-7 h-7 rounded-full bg-white/5 text-slate-400 hover:text-white flex items-center justify-center border border-white/5">
+                <i class="fa-solid fa-xmark text-xs"></i>
+            </button>
+        </div>
+
+        <div id="cart-items-container" class="flex-1 overflow-y-auto p-5 space-y-4 no-scrollbar">
+            <!-- Dimuat otomatis -->
+        </div>
+
+        <div class="p-5 border-t border-white/10 bg-white/[0.01] space-y-4 pb-8">
+            <div class="flex justify-between items-center text-xs sm:text-sm font-bold text-white">
+                <span>Subtotal Belanja</span>
+                <span id="cart-subtotal-price" class="text-blue-400">Rp 0</span>
+            </div>
+            <div class="flex gap-2.5">
+                <button id="clear-cart-btn" class="px-4 py-3 rounded-full bg-white/5 hover:bg-white/10 text-slate-300 font-bold text-xs border border-white/5 transition-transform active:scale-95">
+                    Kosongkan
+                </button>
+                <button id="checkout-cart-btn" class="flex-1 py-3 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 text-white font-bold text-xs text-center shadow-lg shadow-blue-500/15 flex items-center justify-center gap-1.5 transition-transform active:scale-95">
+                    Proses Transaksi <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LAYANAN BELANJA LAYANG UTAMA -->
+    <div class="fixed bottom-4 right-4 z-30 flex flex-col gap-2.5">
+        <button id="back-to-top" class="w-10 h-10 rounded-full bg-white/5 text-slate-300 hover:text-white flex items-center justify-center border border-white/10 opacity-0 pointer-events-none transition-all active:scale-90 shadow-md" aria-label="Kembali Ke Atas">
             <i class="fa-solid fa-arrow-up text-[11px]"></i>
         </button>
 
-        <!-- Floating Action WhatsApp Button -->
-        <a href="https://wa.me/6285117108969?text=Halo%20Admin%20KenoStore,%20saya%20tertarik%20untuk%20berlangganan%20akun%20aplikasi%20premium." target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg shadow-emerald-500/20 active:scale-95 transition-transform" aria-label="WhatsApp Floating Button">
+        <button id="cart-floating-btn" class="relative w-12 h-12 rounded-full bg-blue-600 hover:bg-blue-500 text-white flex items-center justify-center shadow-lg shadow-blue-600/25 active:scale-95 transition-transform" aria-label="Buka Keranjang Belanja">
+            <i class="fa-solid fa-shopping-basket text-lg"></i>
+            <span id="cart-badge-float" class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-red-500 text-white text-[9px] font-bold flex items-center justify-center hidden">0</span>
+        </button>
+
+        <a href="https://wa.me/6285117108969?text=Halo%20Admin%20KenoStore,%20saya%20tertarik%20untuk%20berlangganan%20akun%20aplikasi%20premium%20terbaru." target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-full bg-emerald-500 text-white flex items-center justify-center shadow-lg shadow-emerald-500/20 active:scale-95 transition-transform" aria-label="Hubungi WhatsApp">
             <i class="fa-brands fa-whatsapp text-xl"></i>
         </a>
     </div>
 
-    <!-- Interactive System Toast Messages Container -->
+    <!-- Sistem Kontainer Pesan Toast -->
     <div id="toast-container" class="fixed top-16 left-4 right-4 sm:left-auto sm:right-4 z-50 space-y-2 pointer-events-none sm:w-64"></div>
 
     <script>
-        // Database containing original complete products
+        // Database Produk Lengkap
         const productsData = [
             {
                 id: "netflix",
@@ -821,272 +1078,23 @@
                     }
                 ]
             },
-            {
-                id: "adobe",
-                name: "Adobe Creative Cloud",
-                category: "design",
-                categoryLabel: "Desain & Video",
-                logoText: "Ai",
-                logoBgClass: "bg-red-700 border border-red-600",
-                description: "Paket lengkap seluruh software Adobe (Photoshop, Premiere, Illustrator, dll) di akun pribadi Anda.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Full Apps (Sharing)",
-                        desc: "Akses semua aplikasi dengan status lisensi sharing",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 45000 },
-                            { duration: "3 Bulan", price: 120000 }
-                        ]
-                    },
-                    {
-                        title: "Full Apps (Private)",
-                        desc: "Akses penuh private premium di email pribadi",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 110000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "alightmotion",
-                name: "Alight Motion Pro",
-                category: "design",
-                categoryLabel: "Desain & Video",
-                logoText: "Am",
-                logoBgClass: "bg-emerald-800 border border-emerald-700",
-                description: "Aplikasi motion graphics, visual effects, dan video editing profesional di ponsel tanpa watermark.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Alight Motion Premium",
-                        desc: "Akun private premium full presets & effects",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 10000 },
-                            { duration: "1 Tahun", price: 35000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "applemusic",
-                name: "Apple Music",
-                category: "music",
-                categoryLabel: "Musik",
-                logoIcon: "fa-brands fa-apple",
-                logoBgClass: "bg-slate-800 border border-slate-700",
-                description: "Akses jutaan lagu dengan kualitas suara Spatial Audio & Lossless kualitas orisinal terbaik.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Music Family Plan",
-                        desc: "Gabung ke grup family premium orisinal",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 15000 },
-                            { duration: "3 Bulan", price: 40000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "bstation",
-                name: "Bstation VIP",
-                category: "streaming",
-                categoryLabel: "Streaming Film",
-                logoText: "B",
-                logoBgClass: "bg-pink-600 border border-pink-500",
-                description: "Nonton puluhan ribu konten anime terupdate dengan kualitas Full HD tanpa iklan.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "VIP Premium",
-                        desc: "Status VIP premium orisinal",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 12000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "canva",
-                name: "Canva Pro",
-                category: "design",
-                categoryLabel: "Desain & Video",
-                logoText: "C",
-                logoBgClass: "bg-indigo-600 border border-indigo-500",
-                description: "Rancang materi presentasi, media sosial, pamflet, cetak desain profesional dengan ribuan aset pro.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Team Invite",
-                        desc: "Bergabung ke dalam tim berlisensi Canva Pro",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 10000 },
-                            { duration: "1 Tahun", price: 50000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "capcut",
-                name: "CapCut Pro",
-                category: "design",
-                categoryLabel: "Desain & Video",
-                logoText: "Cp",
-                logoBgClass: "bg-sky-600 border border-sky-500",
-                description: "Aplikasi edit video kreatif paling populer di ponsel dengan ribuan preset, filter, efek premium.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "CapCut Pro Sharing",
-                        desc: "Akses fitur pro lewat akun bersama",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 20000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "chatgpt",
-                name: "ChatGPT Plus",
-                category: "productivity",
-                categoryLabel: "Produktivitas",
-                logoIcon: "fa-solid fa-robot",
-                logoBgClass: "bg-teal-600 border border-teal-500",
-                description: "Dapatkan asisten AI pintar yang siap melayani penulisan naskah, kode program, analisis data kompleks.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Shared Account",
-                        desc: "Akun ChatGPT Plus yang digunakan bersama pengguna lain",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 45000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "spotify",
-                name: "Spotify Premium",
-                category: "music",
-                categoryLabel: "Musik",
-                logoIcon: "fa-brands fa-spotify",
-                logoBgClass: "bg-emerald-600 border border-emerald-500",
-                description: "Dengarkan jutaan lagu bebas gangguan iklan visual maupun audio dengan kualitas suara terjernih.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Premium Sharing",
-                        desc: "Bergabung dalam paket family premium sharing",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 15000 },
-                            { duration: "3 Bulan", price: 40000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "youtube",
-                name: "YouTube Premium",
-                category: "streaming",
-                categoryLabel: "Streaming Film",
-                logoIcon: "fa-brands fa-youtube",
-                logoBgClass: "bg-rose-600 border border-rose-500",
-                description: "Tonton jutaan konten edukasi dan hiburan tanpa iklan terganggu, lengkap dengan YouTube Music Pro.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Family Plan (Sharing)",
-                        desc: "Akun sharing via undangan grup keluarga",
-                        isReady: true,
-                        options: [
-                            { duration: "1 Bulan", price: 12000 },
-                            { duration: "3 Bulan", price: 32000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "dmmlbb",
-                name: "Top-up Diamond MLBB",
-                category: "games",
-                categoryLabel: "Game Topup",
-                logoText: "ML",
-                logoBgClass: "bg-blue-600 border border-blue-500",
-                description: "Top-up diamond Mobile Legends aman, cepat, legal, langsung ke User ID game Anda.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Diamond Murah Fast",
-                        desc: "Masukkan ID & Server saat memesan",
-                        isReady: true,
-                        options: [
-                            { duration: "86 Diamond", price: 20000 },
-                            { duration: "172 Diamond", price: 40000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "robux",
-                name: "Top-up Robux Roblox",
-                category: "games",
-                categoryLabel: "Game Topup",
-                logoText: "R$",
-                logoBgClass: "bg-zinc-700 border border-zinc-600",
-                description: "Top-up mata uang Robux legal aman masuk kilat langsung ke akun Roblox pribadi.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Robux Legal Fast",
-                        desc: "Masukkan Username saat melakukan order",
-                        isReady: true,
-                        options: [
-                            { duration: "80 Robux", price: 18000 },
-                            { duration: "400 Robux", price: 82000 }
-                        ]
-                    }
-                ]
-            },
-            {
-                id: "payment",
-                name: "Metode Pembayaran",
-                category: "services",
-                categoryLabel: "Layanan & Pembayaran",
-                logoIcon: "fa-solid fa-wallet",
-                logoBgClass: "bg-emerald-600 border border-emerald-500",
-                description: "Informasi lengkap detail nomor rekening bank, akun e-wallet, dan QRIS resmi KenoStore.",
-                isReady: true,
-                tiers: [
-                    {
-                        title: "Metode & Scan QRIS",
-                        desc: "Instruksi cara pembayaran otomatis melalui QRIS & Transfer Bank",
-                        isReady: true,
-                        options: [
-                            { duration: "Lihat Rekening", price: 0 }
-                        ]
-                    }
-                ]
-            }
         ];
 
+        // Pengaturan State Keno Store 2.2
         const state = {
             activeCategory: 'all',
             searchQuery: '',
             selectedProduct: null,
             selectedTierIndex: 0,
-            selectedOptionIndex: 0
+            selectedOptionIndex: 0,
+            cart: []
         };
 
+        // KONEKSI SPREADSHEET (WEB APP URL DARI GOOGLE APPS SCRIPT)
+        // Silakan salin URL Aplikasi Web dari langkah Google Apps Script Anda dan tempel di bawah ini:
+        const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxC4pUdS6mThG1isq8gWHTX3adKaFbB1fveUaHe8T_sNUjMDtyYC363d76NncDFVR9a/exec";
+
+        // DOM Elements
         const navbar = document.getElementById('navbar');
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -1097,10 +1105,10 @@
         const searchInput = document.getElementById('search-input');
         const backToTopBtn = document.getElementById('back-to-top');
 
+        // Modal Elements
         const productModal = document.getElementById('product-modal');
         const modalContent = document.getElementById('modal-content');
         const modalCloseBtn = document.getElementById('close-modal');
-        const modalCancelBtn = document.getElementById('modal-cancel');
         const modalLogo = document.getElementById('modal-logo');
         const modalCategory = document.getElementById('modal-category');
         const modalTitle = document.getElementById('modal-title');
@@ -1109,16 +1117,52 @@
         const modalOptionsContainer = document.getElementById('modal-options');
         const modalPrice = document.getElementById('modal-price');
         const modalStatusBadge = document.getElementById('modal-status-badge');
-        const modalBuyBtn = document.getElementById('modal-buy-btn');
+        
+        // Cart Elements
+        const cartDrawer = document.getElementById('cart-drawer');
+        const closeCartBtn = document.getElementById('close-cart-btn');
+        const cartItemsContainer = document.getElementById('cart-items-container');
+        const cartSubtotalPrice = document.getElementById('cart-subtotal-price');
+        const clearCartBtn = document.getElementById('clear-cart-btn');
+        const checkoutCartBtn = document.getElementById('checkout-cart-btn');
+        const cartDrawerCount = document.getElementById('cart-drawer-count');
+
+        // Cart Badges & Buttons
+        const cartNavBtn = document.getElementById('cart-nav-btn');
+        const cartNavBtnMobile = document.getElementById('cart-nav-btn-mobile');
+        const cartFloatingBtn = document.getElementById('cart-floating-btn');
+        const cartBadgeNav = document.getElementById('cart-badge-nav');
+        const cartBadgeNavMobile = document.getElementById('cart-badge-nav-mobile');
+        const cartBadgeFloat = document.getElementById('cart-badge-float');
+
+        // Modal Action Buttons
+        const modalAddCartBtn = document.getElementById('modal-add-cart-btn');
+        const modalInstantPayBtn = document.getElementById('modal-instant-pay-btn');
+
+        // Payment Modal Elements
+        const paymentModal = document.getElementById('payment-modal');
+        const payModalContent = document.getElementById('pay-modal-content');
+        const closePayModalBtn = document.getElementById('close-pay-modal');
+        const payInvoiceItems = document.getElementById('pay-invoice-items');
+        const payInvoiceTotal = document.getElementById('pay-invoice-total');
+        const payOrderId = document.getElementById('pay-order-id');
+        const payConfirmWaBtn = document.getElementById('pay-confirm-wa-btn');
+        
+        const payStepForm = document.getElementById('pay-step-form');
+        const payStepQr = document.getElementById('pay-step-qr');
+        const payBtnNextStep = document.getElementById('pay-btn-next-step');
+        const payModalTitleText = document.getElementById('pay-modal-title-text');
 
         const contactForm = document.getElementById('contact-form');
         const promoBtn = document.getElementById('promo-btn');
         const promoEmailInput = document.getElementById('promo-email');
 
+        // Format Angka ke Rupiah
         function formatIDR(value) {
             return "Rp " + value.toLocaleString('id-ID');
         }
 
+        // Pemuatan Produk Dinamis dengan Jaringan Grid
         function renderProducts() {
             productGrid.innerHTML = '';
             
@@ -1131,35 +1175,52 @@
             if (filteredProducts.length === 0) {
                 productGrid.innerHTML = `
                     <div class="col-span-full py-12 text-center text-apple-textMuted">
-                        <i class="fa-solid fa-face-frown text-3xl mb-2"></i>
+                        <i class="fa-solid fa-face-frown text-4xl mb-3"></i>
                         <p class="font-bold text-sm">Produk Tidak Ditemukan</p>
+                        <p class="text-[10px] mt-1">Coba gunakan kata kunci pencarian yang lain.</p>
                     </div>
                 `;
                 return;
             }
 
-            filteredProducts.forEach((product, idx) => {
+            filteredProducts.forEach((product) => {
                 const card = document.createElement('div');
-                card.className = `group p-3 rounded-2xl liquid-glass liquid-glass-hover flex flex-col items-center justify-center text-center shadow-md relative overflow-hidden transition-all duration-300 active:scale-95 cursor-pointer`;
+                card.className = `group p-4 rounded-2xl liquid-glass liquid-glass-hover flex flex-col items-center justify-between text-center shadow-md relative overflow-hidden transition-all duration-300 active:scale-95 cursor-pointer border border-white/5`;
                 
-                // Clicking triggers details modal
-                card.setAttribute('onclick', `openDetailModal('${product.id}')`);
+                // Event klik kartu membuka modal
+                card.addEventListener('click', () => openDetailModal(product.id));
 
                 let logoContent = product.logoIcon ? `<i class="${product.logoIcon}"></i>` : product.logoText;
 
+                // Cari harga termurah untuk ditampilkan di halaman awal
+                let lowestPrice = 9999999;
+                product.tiers.forEach(t => {
+                    t.options.forEach(o => {
+                        if (o.price < lowestPrice && o.price > 0) lowestPrice = o.price;
+                    });
+                });
+                
+                const hargaText = lowestPrice === 9999999 ? "Gratis/Lihat" : "Mulai " + formatIDR(lowestPrice);
+
                 card.innerHTML = `
-                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center text-white font-black text-sm sm:text-lg shadow-md mb-2 ${product.logoBgClass}">
+                    <div class="w-12 h-12 rounded-2xl flex items-center justify-center text-white font-black text-base sm:text-xl shadow-lg mb-3 transition-transform group-hover:scale-110 duration-300 ${product.logoBgClass}">
                         ${logoContent}
                     </div>
-                    <span class="text-[10px] sm:text-xs font-bold text-slate-300 group-hover:text-white transition-colors line-clamp-2 w-full px-1">
-                        ${product.name}
-                    </span>
+                    <div class="space-y-1 w-full flex-1 flex flex-col justify-between">
+                        <span class="text-xs font-bold text-slate-100 group-hover:text-blue-400 transition-colors line-clamp-1 w-full px-1">
+                            ${product.name}
+                        </span>
+                        <span class="text-[10px] font-extrabold text-blue-400/90 block">
+                            ${hargaText}
+                        </span>
+                    </div>
                 `;
                 
                 productGrid.appendChild(card);
             });
         }
 
+        // Membuka Detail Modal
         function openDetailModal(productId) {
             const product = productsData.find(p => p.id === productId);
             if (!product) return;
@@ -1173,7 +1234,7 @@
             } else {
                 modalLogo.innerHTML = product.logoText;
             }
-            modalLogo.className = `w-10 h-10 sm:w-12 sm:h-12 rounded-xl flex items-center justify-center text-white font-extrabold text-sm sm:text-lg shadow-lg ${product.logoBgClass}`;
+            modalLogo.className = `w-12 h-12 rounded-2xl flex items-center justify-center text-white font-extrabold text-lg shadow-lg ${product.logoBgClass}`;
             
             modalCategory.innerText = product.categoryLabel;
             modalTitle.innerText = product.name;
@@ -1181,7 +1242,7 @@
 
             renderModalPricingUI();
 
-            // Display Animations (Bottom sheet drawer-style on mobile)
+            // Efek Animasi
             productModal.classList.remove('hidden');
             setTimeout(() => {
                 productModal.classList.remove('opacity-0');
@@ -1189,30 +1250,31 @@
             }, 10);
         }
 
+        // Memperbarui UI Pilihan & Harga Modal
         function renderModalPricingUI() {
             const product = state.selectedProduct;
             if (!product) return;
 
-            // 1. Render Tiers
+            // 1. Render Tiers (Paket)
             modalTiersContainer.innerHTML = '';
             product.tiers.forEach((tier, tIdx) => {
                 const tierCard = document.createElement('button');
                 const isActive = tIdx === state.selectedTierIndex;
                 
                 let activeClass = isActive 
-                    ? "border-apple-blue bg-apple-blue/10" 
+                    ? "border-blue-500 bg-blue-500/10" 
                     : "border-white/5 bg-white/[0.01] hover:bg-white/5";
 
-                tierCard.className = `p-2.5 sm:p-3 rounded-xl border transition-all duration-200 outline-none flex flex-col text-left w-full ${activeClass}`;
+                tierCard.className = `p-3 rounded-xl border transition-all duration-200 outline-none flex flex-col text-left w-full ${activeClass}`;
                 
                 tierCard.innerHTML = `
                     <div class="flex items-center justify-between w-full gap-2">
                         <span class="font-bold text-xs text-white leading-tight">${tier.title}</span>
-                        <div class="w-3.5 h-3.5 rounded-full border flex items-center justify-center ${isActive ? 'border-apple-blue bg-apple-blue' : 'border-slate-600'} flex-shrink-0">
+                        <div class="w-3.5 h-3.5 rounded-full border flex items-center justify-center ${isActive ? 'border-blue-500 bg-blue-500' : 'border-slate-600'} flex-shrink-0">
                             ${isActive ? '<i class="fa-solid fa-check text-[8px] text-white"></i>' : ''}
                         </div>
                     </div>
-                    <span class="text-apple-textMuted text-[9px] sm:text-[10px] mt-0.5 line-clamp-2">${tier.desc || ''}</span>
+                    <span class="text-apple-textMuted text-[9px] mt-1 line-clamp-2">${tier.desc || ''}</span>
                 `;
 
                 tierCard.addEventListener('click', () => {
@@ -1224,7 +1286,7 @@
                 modalTiersContainer.appendChild(tierCard);
             });
 
-            // 2. Render Options
+            // 2. Render Opsi Durasi
             modalOptionsContainer.innerHTML = '';
             const currentTier = product.tiers[state.selectedTierIndex];
             
@@ -1234,8 +1296,8 @@
                     const isActive = oIdx === state.selectedOptionIndex;
                     
                     let activeClass = isActive 
-                        ? "bg-apple-blue text-white border-apple-blue font-bold" 
-                        : "bg-white/5 text-slate-300 border-white/5";
+                        ? "bg-blue-600 text-white border-blue-600 font-bold" 
+                        : "bg-white/5 text-slate-300 border-white/5 hover:text-white";
 
                     optionBtn.className = `px-3 py-1.5 rounded-full text-[10px] sm:text-xs border transition-all ${activeClass}`;
                     optionBtn.innerHTML = `
@@ -1252,24 +1314,17 @@
                 });
             }
 
-            // 3. Update Pricing
+            // 3. Update Status & Harga
             const selectedOption = currentTier ? currentTier.options[state.selectedOptionIndex] : null;
             if (selectedOption) {
                 modalPrice.innerText = formatIDR(selectedOption.price);
                 
-                modalStatusBadge.className = "px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[9px] font-bold flex items-center gap-1";
-                modalStatusBadge.innerHTML = `<i class="fa-solid fa-circle-check"></i> Ready`;
-
-                const waMessage = `Halo Admin KenoStore, saya ingin membeli akun:\n` +
-                    `- *Aplikasi:* ${product.name}\n` +
-                    `- *Paket:* ${currentTier.title}\n` +
-                    `- *Durasi:* ${selectedOption.duration}\n` +
-                    `- *Harga:* ${formatIDR(selectedOption.price)}`;
-
-                modalBuyBtn.href = `https://wa.me/6285117108969?text=${encodeURIComponent(waMessage)}`;
+                modalStatusBadge.className = "px-2.5 py-0.5 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-[9px] font-bold flex items-center gap-1 pulse-ready";
+                modalStatusBadge.innerHTML = `<i class="fa-solid fa-circle-check animate-pulse"></i> Stok Ready`;
             }
         }
 
+        // Tutup Detail Modal
         function closeModal() {
             productModal.classList.add('opacity-0');
             modalContent.classList.add('translate-y-full', 'sm:scale-95');
@@ -1279,24 +1334,406 @@
         }
 
         modalCloseBtn.addEventListener('click', closeModal);
-        modalCancelBtn.addEventListener('click', closeModal);
         productModal.addEventListener('click', (e) => {
             if (e.target === productModal) closeModal();
         });
 
+        // MANAJEMEN KERANJANG BELANJA
+        
+        function updateCartBadges() {
+            const count = state.cart.reduce((total, item) => total + item.qty, 0);
+            
+            [cartBadgeNav, cartBadgeNavMobile, cartBadgeFloat].forEach(badge => {
+                if (count > 0) {
+                    badge.innerText = count;
+                    badge.classList.remove('hidden');
+                } else {
+                    badge.classList.add('hidden');
+                }
+            });
+            cartDrawerCount.innerText = `(${count})`;
+        }
+
+        function toggleCartDrawer() {
+            cartDrawer.classList.toggle('translate-x-full');
+            if (!cartDrawer.classList.contains('translate-x-full')) {
+                renderCartDrawerItems();
+            }
+        }
+
+        [cartNavBtn, cartNavBtnMobile, cartFloatingBtn].forEach(btn => {
+            btn.addEventListener('click', toggleCartDrawer);
+        });
+
+        closeCartBtn.addEventListener('click', toggleCartDrawer);
+
+        // Menambahkan Item ke Keranjang Belanja
+        function addToCart() {
+            const product = state.selectedProduct;
+            if (!product) return;
+
+            const currentTier = product.tiers[state.selectedTierIndex];
+            const selectedOption = currentTier ? currentTier.options[state.selectedOptionIndex] : null;
+
+            if (!selectedOption) return;
+
+            const cartItemId = `${product.id}-${state.selectedTierIndex}-${state.selectedOptionIndex}`;
+
+            // Periksa apakah item sudah ada di dalam keranjang belanja
+            const existingItem = state.cart.find(item => item.cartItemId === cartItemId);
+
+            if (existingItem) {
+                existingItem.qty += 1;
+            } else {
+                state.cart.push({
+                    cartItemId: cartItemId,
+                    id: product.id,
+                    name: product.name,
+                    tierTitle: currentTier.title,
+                    duration: selectedOption.duration,
+                    price: selectedOption.price,
+                    logoBgClass: product.logoBgClass,
+                    logoIcon: product.logoIcon,
+                    logoText: product.logoText,
+                    qty: 1
+                });
+            }
+
+            updateCartBadges();
+            closeModal();
+            showToast(`Berhasil menambahkan ${product.name} ke keranjang!`, 'success');
+        }
+
+        modalAddCartBtn.addEventListener('click', addToCart);
+
+        // Menampilkan Daftar Belanjaan di Laci Belanja
+        function renderCartDrawerItems() {
+            cartItemsContainer.innerHTML = '';
+            
+            if (state.cart.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="h-64 flex flex-col items-center justify-center text-center text-apple-textMuted space-y-2">
+                        <i class="fa-solid fa-shopping-basket text-4xl mb-1 opacity-40"></i>
+                        <p class="font-bold text-xs text-white">Keranjang Masih Kosong</p>
+                        <p class="text-[10px]">Silakan pilih paket premium dari katalog kami.</p>
+                    </div>
+                `;
+                cartSubtotalPrice.innerText = formatIDR(0);
+                return;
+            }
+
+            let subtotal = 0;
+
+            state.cart.forEach((item, index) => {
+                const totalItemPrice = item.price * item.qty;
+                subtotal += totalItemPrice;
+
+                const itemDiv = document.createElement('div');
+                itemDiv.className = "p-3 rounded-xl bg-white/[0.02] border border-white/5 flex items-center gap-3 relative";
+
+                let logoContent = item.logoIcon ? `<i class="${item.logoIcon}"></i>` : item.logoText;
+
+                itemDiv.innerHTML = `
+                    <div class="w-9 h-9 rounded-lg flex items-center justify-center text-white font-extrabold text-xs flex-shrink-0 ${item.logoBgClass}">
+                        ${logoContent}
+                    </div>
+                    <div class="flex-1 min-w-0">
+                        <p class="text-xs font-bold text-white truncate">${item.name}</p>
+                        <p class="text-[9px] text-apple-textMuted truncate">${item.tierTitle} (${item.duration})</p>
+                        <p class="text-[10px] font-extrabold text-blue-400 mt-0.5">${formatIDR(totalItemPrice)}</p>
+                    </div>
+                    
+                    <!-- Pengatur Jumlah Kuantitas -->
+                    <div class="flex items-center gap-2">
+                        <button onclick="changeQty(${index}, -1)" class="w-5 h-5 rounded bg-white/5 text-white flex items-center justify-center border border-white/10 active:scale-90 text-[10px]">
+                            <i class="fa-solid fa-minus"></i>
+                        </button>
+                        <span class="text-xs font-bold text-white">${item.qty}</span>
+                        <button onclick="changeQty(${index}, 1)" class="w-5 h-5 rounded bg-white/5 text-white flex items-center justify-center border border-white/10 active:scale-90 text-[10px]">
+                            <i class="fa-solid fa-plus"></i>
+                        </button>
+                    </div>
+                `;
+
+                cartItemsContainer.appendChild(itemDiv);
+            });
+
+            cartSubtotalPrice.innerText = formatIDR(subtotal);
+        }
+
+        // Mengubah Jumlah Kuantitas Item
+        function changeQty(index, change) {
+            state.cart[index].qty += change;
+            if (state.cart[index].qty <= 0) {
+                state.cart.splice(index, 1);
+            }
+            updateCartBadges();
+            renderCartDrawerItems();
+        }
+
+        // Mengosongkan Keranjang Belanja
+        clearCartBtn.addEventListener('click', () => {
+            state.cart = [];
+            updateCartBadges();
+            renderCartDrawerItems();
+            showToast("Keranjang berhasil dikosongkan.", "success");
+        });
+
+        // BUKA MODAL NOTA TRANSAKSI (LOGIKA TRANSAKSI DUA STEP FORMULIR)
+        function openPaymentModal() {
+            if (state.cart.length === 0) {
+                showToast("Keranjang Anda kosong. Tambahkan produk terlebih dahulu.", "error");
+                return;
+            }
+
+            // Kembalikan tampilan modal ke Step 1 (Pengisian Formulir)
+            payStepForm.classList.remove('hidden');
+            payStepQr.classList.add('hidden');
+            payBtnNextStep.classList.remove('hidden');
+            payConfirmWaBtn.classList.add('hidden');
+            payModalTitleText.innerHTML = `<i class="fa-solid fa-file-signature text-blue-500"></i> Lengkapi Data Anda`;
+
+            // Kosongkan formulir lama
+            document.getElementById('buyer-name').value = '';
+            document.getElementById('buyer-phone').value = '';
+            document.getElementById('buyer-notes').value = '';
+
+            // Generate Kode Transaksi Unik Berbasis Detik Waktu Saat Ini
+            const date = new Date();
+            const uniqueId = `KS-${date.getFullYear()}${(date.getMonth()+1).toString().padStart(2, '0')}-${date.getSeconds()}${Math.floor(100 + Math.random() * 900)}`;
+            payOrderId.innerText = uniqueId;
+
+            // Buka Modal Transaksi
+            paymentModal.classList.remove('hidden');
+            setTimeout(() => {
+                paymentModal.classList.remove('opacity-0');
+                payModalContent.classList.remove('translate-y-full', 'sm:scale-95');
+            }, 10);
+        }
+
+        // Event Listener Tombol Lanjutkan ke Step 2 (QRIS & Pengiriman Spreadsheet)
+        payBtnNextStep.addEventListener('click', () => {
+            const buyerName = document.getElementById('buyer-name').value.trim();
+            const buyerPhone = document.getElementById('buyer-phone').value.trim();
+            const buyerNotes = document.getElementById('buyer-notes').value.trim();
+
+            if (!buyerName || !buyerPhone) {
+                showToast("Nama dan No. WhatsApp wajib diisi.", "error");
+                return;
+            }
+
+            // Sembunyikan formulir dan tampilkan QRIS (Step 2)
+            payStepForm.classList.add('hidden');
+            payStepQr.classList.remove('hidden');
+            payBtnNextStep.classList.add('hidden');
+            payConfirmWaBtn.classList.remove('hidden');
+            payModalTitleText.innerHTML = `<i class="fa-solid fa-receipt text-blue-500"></i> Nota Pembayaran Keno Store`;
+
+            // Hitung total belanjaan dan masukkan ke invoice
+            payInvoiceItems.innerHTML = '';
+            let total = 0;
+
+            state.cart.forEach(item => {
+                const totalItemPrice = item.price * item.qty;
+                total += totalItemPrice;
+
+                const itemRow = document.createElement('div');
+                itemRow.className = "flex justify-between items-center text-[11px] text-slate-300";
+                itemRow.innerHTML = `
+                    <span class="truncate pr-4">${item.name} (${item.tierTitle}) x${item.qty}</span>
+                    <span class="font-bold flex-shrink-0 text-white">${formatIDR(totalItemPrice)}</span>
+                `;
+                payInvoiceItems.appendChild(itemRow);
+            });
+
+            payInvoiceTotal.innerText = formatIDR(total);
+            const uniqueId = payOrderId.innerText;
+
+            // Susun draf pesan WhatsApp yang berisi data pembeli dari formulir
+            let orderText = `Halo Admin KenoStore, saya ingin melakukan pembayaran untuk pesanan baru:\n\n`;
+            orderText += `*=== DATA PEMBELI ===*\n`;
+            orderText += `• *Nama:* ${buyerName}\n`;
+            orderText += `• *WhatsApp:* ${buyerPhone}\n`;
+            if (buyerNotes) {
+                orderText += `• *Catatan / Detail Akun:* ${buyerNotes}\n`;
+            }
+            orderText += `\n*=== RINCIAN PESANAN ===*\n`;
+            orderText += `*Kode Transaksi:* ${uniqueId}\n`;
+            orderText += `-------------------------------------------\n`;
+            state.cart.forEach(item => {
+                orderText += `• *${item.name}* (${item.tierTitle} - ${item.duration}) x${item.qty} - ${formatIDR(item.price * item.qty)}\n`;
+            });
+            orderText += `-------------------------------------------\n`;
+            orderText += `*Total Pembayaran:* ${formatIDR(total)}\n\n`;
+            orderText += `Saya sudah melakukan pembayaran ke QRIS Anda. Mohon segera diproses ya min!`;
+
+            // Event saat melakukan konfirmasi WhatsApp & mengirim ke Google Sheets
+            payConfirmWaBtn.onclick = async () => {
+                // Nonaktifkan tombol agar tidak dobel klik
+                payConfirmWaBtn.disabled = true;
+                payConfirmWaBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin text-sm"></i> Memproses...';
+
+                // Siapkan data payload transaksi
+                const itemsList = state.cart.map(item => `${item.name} (${item.tierTitle} - ${item.duration}) x${item.qty}`).join(", ");
+                const payloadData = {
+                    orderId: uniqueId,
+                    name: buyerName,
+                    whatsapp: buyerPhone,
+                    items: itemsList,
+                    totalPrice: total,
+                    notes: buyerNotes,
+                    timestamp: new Date().toLocaleString('id-ID')
+                };
+
+                // Kirim data ke Google Sheets via Image Ping (bypass CORS 100%)
+                if (APPS_SCRIPT_URL && APPS_SCRIPT_URL !== "") {
+                    const params = new URLSearchParams({
+                        orderId: payloadData.orderId,
+                        name: payloadData.name,
+                        whatsapp: payloadData.whatsapp,
+                        items: payloadData.items,
+                        totalPrice: String(payloadData.totalPrice),
+                        notes: payloadData.notes || "",
+                        timestamp: payloadData.timestamp
+                    });
+                    await new Promise((resolve) => {
+                        const img = new Image();
+                        img.onload = img.onerror = () => resolve();
+                        setTimeout(resolve, 6000);
+                        img.src = APPS_SCRIPT_URL + "?" + params.toString() + "&t=" + Date.now();
+                    });
+                }
+
+                // Buka WhatsApp di tab baru
+                window.open(`https://wa.me/6285117108969?text=${encodeURIComponent(orderText)}`, '_blank');
+
+                // Tutup payment modal
+                closePayModal();
+
+                // Isi data struk sukses
+                document.getElementById('success-date').textContent = new Date().toLocaleDateString('id-ID', { day:'numeric', month:'long', year:'numeric' });
+                document.getElementById('success-order-id').textContent = uniqueId;
+                document.getElementById('success-total').textContent = formatIDR(total);
+
+                const itemsListEl = document.getElementById('success-items-list');
+                itemsListEl.innerHTML = '';
+                state.cart.forEach(item => {
+                    const row = document.createElement('div');
+                    row.className = 'flex justify-between items-center py-0.5';
+                    row.innerHTML = `
+                        <span class="text-[10px] text-slate-300 truncate pr-2">${item.name} (${item.tierTitle}) x${item.qty}</span>
+                        <span class="text-[10px] font-bold text-white flex-shrink-0">${formatIDR(item.price * item.qty)}</span>
+                    `;
+                    itemsListEl.appendChild(row);
+                });
+
+                // Simpan data untuk cetak struk
+                window._lastReceiptData = {
+                    orderId: uniqueId,
+                    name: buyerName,
+                    whatsapp: buyerPhone,
+                    notes: buyerNotes,
+                    items: state.cart.map(i => ({ name: i.name, tier: i.tierTitle, duration: i.duration, qty: i.qty, price: i.price })),
+                    total: total,
+                    timestamp: payloadData.timestamp
+                };
+
+                // Kosongkan keranjang belanja
+                state.cart = [];
+                updateCartBadges();
+                renderCartDrawerItems();
+
+                // Reset tombol
+                payConfirmWaBtn.disabled = false;
+                payConfirmWaBtn.innerHTML = '<i class="fa-brands fa-whatsapp text-sm"></i> Kirim Konfirmasi ke WhatsApp';
+
+                // Tampilkan modal sukses dengan animasi
+                const successModal = document.getElementById('success-modal');
+                const successContent = document.getElementById('success-modal-content');
+                successModal.classList.remove('hidden');
+                setTimeout(() => {
+                    successModal.classList.remove('opacity-0');
+                    successContent.classList.remove('scale-75');
+                    successContent.classList.add('scale-100');
+                    startConfetti();
+                }, 30);
+            };
+        });
+
+        checkoutCartBtn.addEventListener('click', () => {
+            toggleCartDrawer();
+            openPaymentModal();
+        });
+
+        // Tombol Pembayaran Instan Dari Modal Produk
+        modalInstantPayBtn.addEventListener('click', () => {
+            const product = state.selectedProduct;
+            if (!product) return;
+
+            const currentTier = product.tiers[state.selectedTierIndex];
+            const selectedOption = currentTier ? currentTier.options[state.selectedOptionIndex] : null;
+
+            if (!selectedOption) return;
+
+            // Kosongkan keranjang dulu, isi khusus produk instan ini, lalu langsung bayar
+            state.cart = [{
+                cartItemId: `${product.id}-${state.selectedTierIndex}-${state.selectedOptionIndex}`,
+                id: product.id,
+                name: product.name,
+                tierTitle: currentTier.title,
+                duration: selectedOption.duration,
+                price: selectedOption.price,
+                logoBgClass: product.logoBgClass,
+                logoIcon: product.logoIcon,
+                logoText: product.logoText,
+                qty: 1
+            }];
+
+            updateCartBadges();
+            closeModal();
+            openPaymentModal();
+        });
+
+        // Tutup Modal Transaksi
+        function closePayModal() {
+            paymentModal.classList.add('opacity-0');
+            payModalContent.classList.add('translate-y-full', 'sm:scale-95');
+            setTimeout(() => {
+                paymentModal.classList.add('hidden');
+            }, 300);
+        }
+
+        closePayModalBtn.addEventListener('click', closePayModal);
+        paymentModal.addEventListener('click', (e) => {
+            if (e.target === paymentModal) closePayModal();
+        });
+
+        // Salin Kode Transaksi ke Clipboard
+        function salinKodeTransaksi() {
+            const copyText = payOrderId.innerText;
+            const el = document.createElement('textarea');
+            el.value = copyText;
+            document.body.appendChild(el);
+            el.select();
+            document.execCommand('copy');
+            document.body.removeChild(el);
+            showToast("Kode Transaksi berhasil disalin ke clipboard!", "success");
+        }
+
+        // PENGELOLA EVENT KATEGORI PENYARING
         filterContainer.addEventListener('click', (e) => {
             const btn = e.target.closest('.filter-btn');
             if (!btn) return;
 
             document.querySelectorAll('.filter-btn').forEach(button => {
-                button.className = "filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5";
+                button.className = "filter-btn flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white/5 text-apple-textMuted border border-white/5 hover:text-white";
             });
 
-            btn.className = "filter-btn active flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-white text-apple-black";
+            btn.className = "filter-btn active flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-tight transition-all bg-blue-600 text-white";
             state.activeCategory = btn.getAttribute('data-category');
             renderProducts();
             
-            // Auto smooth scroll horizontally
+            // Pengguliran horizontal mulus otomatis
             const containerWidth = filterContainer.clientWidth;
             filterContainer.scrollTo({
                 left: btn.offsetLeft - (containerWidth / 2) + (btn.clientWidth / 2),
@@ -1309,25 +1746,29 @@
             renderProducts();
         });
 
-        // Form submission simulation
+        // Pengiriman Formulir Kontak Ke Email Pribadi
         contactForm.addEventListener('submit', (e) => {
             e.preventDefault();
-            showToast('Membuka aplikasi email Anda...', 'success');
+            showToast('Membuka aplikasi email klien Anda...', 'success');
             setTimeout(() => {
                 window.location.href = `mailto:support@KenoStore.com?subject=${encodeURIComponent(document.getElementById('subject').value)}&body=${encodeURIComponent(document.getElementById('message').value)}`;
             }, 1000);
         });
 
+        // Pengelola Tampilan Pesan Pemberitahuan Toast
         function showToast(message, type = 'success') {
             const toast = document.createElement('div');
-            toast.className = `p-3 rounded-xl flex items-center gap-2.5 shadow-lg text-[11px] font-semibold backdrop-blur-xl border w-full transition-all duration-300 transform translate-y-3 opacity-0`;
+            toast.className = `p-3 rounded-xl flex items-center gap-2.5 shadow-lg text-[11px] font-semibold backdrop-blur-xl border w-full transition-all duration-300 transform translate-y-3 opacity-0 pointer-events-auto`;
             
-            let bgStyle = 'bg-apple-black/90 border-white/10 text-white';
+            let bgStyle = 'bg-apple-black/95 border-white/10 text-white';
             let icon = '<i class="fa-solid fa-circle-info text-apple-blue"></i>';
 
             if (type === 'success') {
                 bgStyle = 'bg-apple-black/95 border-emerald-500/20 text-white';
                 icon = '<i class="fa-solid fa-circle-check text-emerald-400"></i>';
+            } else if (type === 'error') {
+                bgStyle = 'bg-apple-black/95 border-red-500/20 text-white';
+                icon = '<i class="fa-solid fa-circle-exclamation text-red-400"></i>';
             }
 
             toast.className += ` ${bgStyle}`;
@@ -1343,19 +1784,20 @@
             setTimeout(() => {
                 toast.classList.add('opacity-0', 'translate-y-1');
                 setTimeout(() => toast.remove(), 400);
-            }, 3000);
+            }, 4000);
         }
 
+        // Pendaftaran Promo Email
         promoBtn.addEventListener('click', () => {
             if (promoEmailInput.value.includes('@')) {
-                showToast('Email terdaftar promo khusus!', 'success');
+                showToast('Email Anda terdaftar promo khusus dengan sukses!', 'success');
                 promoEmailInput.value = '';
             } else {
-                showToast('Format email salah.', 'error');
+                showToast('Format alamat email Anda tidak valid.', 'error');
             }
         });
 
-        // FAQ Toggle
+        // FAQ Akordion
         document.querySelectorAll('.faq-toggle').forEach(toggle => {
             toggle.addEventListener('click', () => {
                 const contentId = toggle.getAttribute('data-id');
@@ -1372,6 +1814,7 @@
             });
         });
 
+        // Pengamat Kemunculan Efek Gulir
         function initScrollReveal() {
             const elements = document.querySelectorAll('.scroll-reveal');
             const observer = new IntersectionObserver((entries) => {
@@ -1384,14 +1827,16 @@
             elements.forEach(el => observer.observe(el));
         }
 
+        // Pemuatan Selesai Awal Layar Loading
         window.addEventListener('load', () => {
             setTimeout(() => {
                 loadingScreen.classList.add('opacity-0');
                 setTimeout(() => loadingScreen.classList.add('hidden'), 500);
                 initScrollReveal();
-            }, 400);
+            }, 500);
         });
 
+        // Pengguliran Efek Navigasi Transparan & Tombol Atas
         window.addEventListener('scroll', () => {
             if (window.scrollY > 40) {
                 navbar.classList.add('shadow-lg', 'bg-apple-black/90', 'py-1');
@@ -1410,6 +1855,7 @@
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
 
+        // Menu Toggle Seluler Drawer
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
             menuIcon.className = mobileMenu.classList.contains('hidden') 
@@ -1424,6 +1870,7 @@
             });
         });
 
+        // LOGIKA SLIDER HERO PROMO
         const track = document.getElementById('hero-carousel-track');
         const prevBtn = document.getElementById('carousel-prev');
         const nextBtn = document.getElementById('carousel-next');
@@ -1436,9 +1883,9 @@
             dots.forEach((dot, idx) => {
                 if (idx === currentSlideIndex) {
                     dot.classList.add('bg-white', 'w-4');
-                    dot.classList.remove('bg-white/20', 'w-1.5');
+                    dot.classList.remove('bg-white/25', 'w-1.5');
                 } else {
-                    dot.classList.add('bg-white/20', 'w-1.5');
+                    dot.classList.add('bg-white/25', 'w-1.5');
                     dot.classList.remove('bg-white', 'w-4');
                 }
             });
@@ -1474,7 +1921,7 @@
             startAutoSlide();
         }
 
-        // Touch swiping triggers
+        // Sentuhan Geser di Seluler untuk Slider Hero
         let startX = 0;
         let isDragging = false;
 
@@ -1495,9 +1942,200 @@
             isDragging = false;
         });
 
+        // LOGIKA SLIDER TESTIMONI PELANGGAN (BARU DI v2.0)
+        const testiTrack = document.getElementById('testi-track');
+        const testiPrev = document.getElementById('testi-prev');
+        const testiNext = document.getElementById('testi-next');
+        let currentTestiIndex = 0;
+        const totalTesti = 3;
+
+        function updateTestiSlider() {
+            testiTrack.style.transform = `translateX(-${currentTestiIndex * 100}%)`;
+        }
+
+        testiNext.addEventListener('click', () => {
+            currentTestiIndex = (currentTestiIndex + 1) % totalTesti;
+            updateTestiSlider();
+        });
+
+        testiPrev.addEventListener('click', () => {
+            currentTestiIndex = (currentTestiIndex - 1 + totalTesti) % totalTesti;
+            updateTestiSlider();
+        });
+
+        // HITUNG MUNDUR PROMO FLASH SALE
+        function startFlashSaleTimer() {
+            const timerContainer = document.getElementById('flash-sale-timer');
+            
+            // Set waktu target flash sale hari ini pukul 23:59:59
+            const targetDate = new Date();
+            targetDate.setHours(23, 59, 59, 999);
+
+            function updateTimer() {
+                const now = new Date().getTime();
+                const difference = targetDate.getTime() - now;
+
+                if (difference <= 0) {
+                    timerContainer.innerHTML = "PROMO SELESAI";
+                    return;
+                }
+
+                const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+                
+                // Format Teks
+                const hText = hours.toString().padStart(2, '0');
+                const mText = minutes.toString().padStart(2, '0');
+                const sText = seconds.toString().padStart(2, '0');
+
+                timerContainer.innerHTML = `<span>${hText}</span>:<span>${mText}</span>:<span>${sText}</span> Sisa Waktu`;
+            }
+
+            updateTimer();
+            setInterval(updateTimer, 1000);
+        }
+
+
+        // ============================================
+        // FUNGSI MODAL SUKSES
+        // ============================================
+
+        function closeSuccessModal() {
+            const successModal = document.getElementById('success-modal');
+            const successContent = document.getElementById('success-modal-content');
+            successModal.classList.add('opacity-0');
+            successContent.classList.remove('scale-100');
+            successContent.classList.add('scale-75');
+            setTimeout(() => successModal.classList.add('hidden'), 400);
+        }
+
+        function backToHome() {
+            closeSuccessModal();
+            setTimeout(() => {
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }, 300);
+        }
+
+        function cetakStruk() {
+            const data = window._lastReceiptData;
+            if (!data) return;
+
+            const itemsHTML = data.items.map(i => `
+                <tr>
+                    <td style="padding:6px 8px; color:#334155; font-size:12px;">${i.name} (${i.tier} - ${i.duration})</td>
+                    <td style="padding:6px 8px; text-align:center; color:#334155; font-size:12px;">x${i.qty}</td>
+                    <td style="padding:6px 8px; text-align:right; color:#1e293b; font-weight:bold; font-size:12px;">Rp ${(i.price * i.qty).toLocaleString('id-ID')}</td>
+                </tr>
+            `).join('');
+
+            const printContent = `
+                <div style="font-family: 'Segoe UI', Arial, sans-serif; max-width: 400px; margin: 0 auto; padding: 32px; color: #1e293b;">
+                    <div style="text-align:center; margin-bottom:24px; padding-bottom:16px; border-bottom: 2px dashed #e2e8f0;">
+                        <div style="background:#2563eb; color:white; width:44px; height:44px; border-radius:12px; display:inline-flex; align-items:center; justify-content:center; font-size:20px; margin-bottom:8px;">👑</div>
+                        <h1 style="font-size:20px; font-weight:900; margin:4px 0; color:#0f172a;">Keno Store</h1>
+                        <p style="font-size:11px; color:#64748b; margin:0;">Jasa Akun Premium Terpercaya</p>
+                        <p style="font-size:11px; color:#64748b; margin:4px 0 0;">wa.me/6285117108969</p>
+                    </div>
+
+                    <div style="margin-bottom:16px;">
+                        <table style="width:100%; font-size:12px; border-collapse:collapse;">
+                            <tr><td style="color:#64748b; padding:3px 0;">Kode Transaksi</td><td style="font-weight:bold; color:#2563eb; text-align:right;">${data.orderId}</td></tr>
+                            <tr><td style="color:#64748b; padding:3px 0;">Tanggal</td><td style="font-weight:600; text-align:right;">${data.timestamp}</td></tr>
+                            <tr><td style="color:#64748b; padding:3px 0;">Nama</td><td style="font-weight:600; text-align:right;">${data.name}</td></tr>
+                            <tr><td style="color:#64748b; padding:3px 0;">WhatsApp</td><td style="font-weight:600; text-align:right;">${data.whatsapp}</td></tr>
+                            ${data.notes ? `<tr><td style="color:#64748b; padding:3px 0;">Catatan</td><td style="font-weight:600; text-align:right;">${data.notes}</td></tr>` : ''}
+                        </table>
+                    </div>
+
+                    <div style="margin-bottom:16px; border-top:2px dashed #e2e8f0; padding-top:16px;">
+                        <p style="font-size:10px; font-weight:800; text-transform:uppercase; letter-spacing:1px; color:#94a3b8; margin-bottom:8px;">Rincian Pesanan</p>
+                        <table style="width:100%; border-collapse:collapse;">
+                            <thead>
+                                <tr style="background:#f8fafc;">
+                                    <th style="padding:6px 8px; text-align:left; font-size:10px; color:#64748b; font-weight:700; text-transform:uppercase;">Produk</th>
+                                    <th style="padding:6px 8px; text-align:center; font-size:10px; color:#64748b; font-weight:700;">Qty</th>
+                                    <th style="padding:6px 8px; text-align:right; font-size:10px; color:#64748b; font-weight:700;">Harga</th>
+                                </tr>
+                            </thead>
+                            <tbody>${itemsHTML}</tbody>
+                        </table>
+                    </div>
+
+                    <div style="border-top:2px solid #0f172a; padding-top:12px; margin-bottom:24px;">
+                        <div style="display:flex; justify-content:space-between; align-items:center;">
+                            <span style="font-size:14px; font-weight:800; color:#0f172a;">TOTAL PEMBAYARAN</span>
+                            <span style="font-size:18px; font-weight:900; color:#16a34a;">Rp ${data.total.toLocaleString('id-ID')}</span>
+                        </div>
+                    </div>
+
+                    <div style="text-align:center; padding:16px; background:#f0fdf4; border-radius:12px; border:1px solid #bbf7d0;">
+                        <p style="font-size:13px; font-weight:800; color:#15803d; margin:0 0 4px;">✅ Pesanan Dikonfirmasi</p>
+                        <p style="font-size:11px; color:#166534; margin:0;">Tim kami akan segera memproses pesanan Anda</p>
+                    </div>
+
+                    <p style="text-align:center; font-size:10px; color:#94a3b8; margin-top:24px;">Terima kasih telah berbelanja di Keno Store 🙏</p>
+                </div>
+            `;
+
+            const printArea = document.getElementById('print-area');
+            printArea.innerHTML = printContent;
+            printArea.classList.remove('hidden');
+            window.print();
+            printArea.classList.add('hidden');
+        }
+
+        // ============================================
+        // FUNGSI CONFETTI ANIMASI
+        // ============================================
+        function startConfetti() {
+            const canvas = document.getElementById('confetti-canvas');
+            if (!canvas) return;
+            const ctx = canvas.getContext('2d');
+            canvas.width = canvas.offsetWidth;
+            canvas.height = canvas.offsetHeight;
+
+            const colors = ['#3b82f6','#10b981','#f59e0b','#ec4899','#8b5cf6','#06b6d4'];
+            const particles = Array.from({ length: 80 }, () => ({
+                x: Math.random() * canvas.width,
+                y: Math.random() * canvas.height - canvas.height,
+                r: Math.random() * 5 + 2,
+                d: Math.random() * 3 + 1,
+                color: colors[Math.floor(Math.random() * colors.length)],
+                tilt: Math.random() * 10 - 5,
+                tiltAngle: 0,
+                tiltSpeed: Math.random() * 0.1 + 0.05
+            }));
+
+            let frame = 0;
+            const maxFrames = 180;
+
+            function drawConfetti() {
+                if (frame >= maxFrames) { ctx.clearRect(0, 0, canvas.width, canvas.height); return; }
+                ctx.clearRect(0, 0, canvas.width, canvas.height);
+                particles.forEach(p => {
+                    p.tiltAngle += p.tiltSpeed;
+                    p.y += p.d;
+                    p.tilt = Math.sin(p.tiltAngle) * 10;
+                    if (p.y > canvas.height) { p.y = -10; p.x = Math.random() * canvas.width; }
+                    ctx.beginPath();
+                    ctx.lineWidth = p.r;
+                    ctx.strokeStyle = p.color;
+                    ctx.moveTo(p.x + p.tilt, p.y);
+                    ctx.lineTo(p.x + p.tilt + p.r, p.y + p.r * 2);
+                    ctx.stroke();
+                });
+                frame++;
+                requestAnimationFrame(drawConfetti);
+            }
+            drawConfetti();
+        }
+
+        // Inisialisasi Seluruh Fungsi Toko
         updateSlider();
         startAutoSlide();
         renderProducts();
+        startFlashSaleTimer();
     </script>
 </body>
 </html>
